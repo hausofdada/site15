@@ -1,0 +1,97 @@
+/* ============================================================
+   DADA STUDIO - DESIGN TOKENS
+   Brand: #FF4200 Orange | #0C0C0C Black | #FFFFFF White
+   Fonts: Satoshi (display) | Poppins (body)
+   ============================================================ */
+
+:root {
+  /* ── COLORS ── */
+  --orange:       #FF4200;
+  --orange-dark:  #CC3500;
+  --orange-light: #FF6B3D;
+  --orange-10:    rgba(255, 66, 0, 0.10);
+  --orange-20:    rgba(255, 66, 0, 0.20);
+
+  --black:      #0C0C0C;
+  --grey-900:   #141414;
+  --grey-800:   #1A1A1A;
+  --grey-700:   #242424;
+  --grey-600:   #2E2E2E;
+  --grey-400:   #666666;
+  --grey-300:   #888888;
+  --grey-200:   #B0B0B0;
+  --white:      #FFFFFF;
+  --white-08:   rgba(255, 255, 255, 0.08);
+  --white-12:   rgba(255, 255, 255, 0.12);
+  --white-20:   rgba(255, 255, 255, 0.20);
+
+  /* ── TYPOGRAPHY ── */
+  --font-display: 'Satoshi', sans-serif;
+  --font-body:    'Poppins', sans-serif;
+
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-bold:    700;
+  --weight-black:   900;
+
+  /* Fluid type scale */
+  --text-xs:   clamp(0.70rem,  0.9vw,  0.80rem);
+  --text-sm:   clamp(0.85rem,  1.1vw,  0.95rem);
+  --text-base: clamp(0.95rem,  1.4vw,  1.10rem);
+  --text-lg:   clamp(1.15rem,  2.0vw,  1.40rem);
+  --text-xl:   clamp(1.40rem,  2.8vw,  2.00rem);
+  --text-2xl:  clamp(1.80rem,  3.5vw,  3.00rem);
+  --text-3xl:  clamp(2.20rem,  5.0vw,  4.50rem);
+  --text-hero: clamp(2.80rem,  7.5vw,  7.00rem);
+
+  /* ── SPACING ── */
+  --sp-1:  0.25rem;
+  --sp-2:  0.50rem;
+  --sp-3:  0.75rem;
+  --sp-4:  1.00rem;
+  --sp-5:  1.25rem;
+  --sp-6:  1.50rem;
+  --sp-8:  2.00rem;
+  --sp-10: 2.50rem;
+  --sp-12: 3.00rem;
+  --sp-14: 3.50rem;
+  --sp-16: 4.00rem;
+  --sp-20: 5.00rem;
+  --sp-24: 6.00rem;
+  --sp-32: 8.00rem;
+  --sp-40: 10.00rem;
+
+  /* ── BORDER RADIUS ── */
+  --radius-xs:   3px;
+  --radius-sm:   6px;
+  --radius-md:   12px;
+  --radius-lg:   20px;
+  --radius-xl:   32px;
+  --radius-pill: 999px;
+
+  /* ── SHADOWS ── */
+  --shadow-sm:     0 2px 12px rgba(0, 0, 0, 0.35);
+  --shadow-md:     0 8px 32px rgba(0, 0, 0, 0.45);
+  --shadow-lg:     0 20px 60px rgba(0, 0, 0, 0.55);
+  --shadow-orange: 0 0 40px rgba(255, 66, 0, 0.35);
+  --shadow-card:   0 1px 0 rgba(255, 255, 255, 0.06) inset,
+                   0 20px 60px rgba(0, 0, 0, 0.40);
+
+  /* ── TRANSITIONS ── */
+  --ease-fast:   0.18s ease;
+  --ease-base:   0.40s cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-slow:   0.70s cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-expo:   0.60s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* ── LAYOUT ── */
+  --container-max:  1280px;
+  --container-wide: 1400px;
+  --nav-height:     76px;
+
+  /* ── Z-INDEX ── */
+  --z-base:    1;
+  --z-card:    10;
+  --z-overlay: 50;
+  --z-nav:     100;
+}

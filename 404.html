@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="meta_title_404">404 | Haus of DADA | Branding & Marketing Agency, Berlin</title>
+    <meta name="description" data-i18n="meta_desc_404" content="Berlin-based creative studio offering branding, UI/UX, motion graphics, web development & commercial production. Bold work. Fast delivery. From €999.">
+    <!-- SEO & Social -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#FF4200">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hausofdada.com/404.html">
+    <meta property="og:title" data-i18n="meta_title_404" content="404 | Haus of DADA | Branding & Marketing Agency, Berlin">
+    <meta property="og:description" data-i18n="meta_desc_404" content="Berlin-based creative studio offering branding, UI/UX, motion graphics, web development & commercial production. Bold work. Fast delivery. From €999.">
+    <meta property="og:image" content="https://hausofdada.com/assets/og-image-1200x630.jpg">
+    <meta property="og:site_name" content="Haus of DADA">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" data-i18n="meta_title_404" content="404 | Haus of DADA | Branding & Marketing Agency, Berlin">
+    <meta name="twitter:description" data-i18n="meta_desc_404" content="Berlin-based creative studio offering branding, UI/UX, motion graphics, web development & commercial production. Bold work. Fast delivery. From €999.">
+    <meta name="twitter:image" content="https://hausofdada.com/assets/og-image-1200x630.jpg">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="shortcut icon" href="assets/favicon.svg">
+    <script src="assets/js/translations.js" defer></script>
+    <script src="assets/js/i18n.js" defer></script>
+    <script src="assets/js/cookies.js" defer></script>
+    <style>
+        /* ── 404 Page Styles ── */
+        .notfound {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: var(--black);
+            text-align: center;
+            padding: var(--sp-8);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Animated background blobs */
+        .notfound__bg {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .notfound__blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(100px);
+            animation: blobDrift 8s ease-in-out infinite;
+        }
+
+        .notfound__blob--1 {
+            width: 500px;
+            height: 500px;
+            top: -15%;
+            left: -10%;
+            background: radial-gradient(circle, rgba(255, 66, 0, 0.14) 0%, transparent 70%);
+        }
+
+        .notfound__blob--2 {
+            width: 400px;
+            height: 400px;
+            bottom: -10%;
+            right: -5%;
+            background: radial-gradient(circle, rgba(255, 66, 0, 0.08) 0%, transparent 70%);
+            animation-delay: -4s;
+        }
+
+        @keyframes blobDrift {
+
+            0%,
+            100% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            50% {
+                transform: translate(20px, -20px) scale(1.05);
+            }
+        }
+
+        /* Giant 404 ghost number */
+        .notfound__ghost {
+            font-family: var(--font-display);
+            font-size: clamp(8rem, 22vw, 18rem);
+            font-weight: var(--weight-black);
+            color: rgba(255, 255, 255, 0.03);
+            line-height: 1;
+            position: absolute;
+            user-select: none;
+            letter-spacing: -0.05em;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+        }
+
+        /* Content */
+        .notfound__inner {
+            position: relative;
+            z-index: 1;
+            max-width: 560px;
+        }
+
+        .notfound__label {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--sp-2);
+            font-size: var(--text-xs);
+            color: var(--orange);
+            font-family: var(--font-body);
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            margin-bottom: var(--sp-6);
+        }
+
+        .notfound__label::before {
+            content: '';
+            width: 18px;
+            height: 2px;
+            background: var(--orange);
+            border-radius: var(--radius-pill);
+        }
+
+        .notfound__code {
+            font-family: var(--font-display);
+            font-size: clamp(4rem, 12vw, 8rem);
+            font-weight: var(--weight-black);
+            color: var(--white);
+            line-height: 1;
+            margin-bottom: var(--sp-6);
+        }
+
+        .notfound__code span {
+            color: var(--orange);
+        }
+
+        .notfound__title {
+            font-family: var(--font-display);
+            font-size: clamp(1.4rem, 4vw, 2rem);
+            font-weight: var(--weight-black);
+            color: var(--white);
+            margin-bottom: var(--sp-4);
+            line-height: 1.2;
+        }
+
+        .notfound__desc {
+            font-size: var(--text-base);
+            color: var(--grey-400);
+            font-family: var(--font-body);
+            line-height: 1.75;
+            margin-bottom: var(--sp-10);
+        }
+
+        .notfound__actions {
+            display: flex;
+            gap: var(--sp-4);
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Quick links */
+        .notfound__links {
+            margin-top: var(--sp-16);
+            display: flex;
+            gap: var(--sp-2);
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .notfound__links-label {
+            font-size: var(--text-xs);
+            color: var(--grey-600);
+            font-family: var(--font-body);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-right: var(--sp-2);
+        }
+
+        .notfound__link {
+            font-size: var(--text-xs);
+            color: var(--grey-400);
+            font-family: var(--font-body);
+            border: 1px solid var(--white-08);
+            border-radius: var(--radius-pill);
+            padding: var(--sp-2) var(--sp-4);
+            transition: all var(--ease-fast);
+        }
+
+        .notfound__link:hover {
+            border-color: var(--orange);
+            color: var(--orange);
+        }
+
+        /* Navbar minimal */
+        .notfound__nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: var(--sp-5) var(--sp-8);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 100;
+            background: linear-gradient(to bottom, rgba(12, 12, 12, 0.8) 0%, transparent 100%);
+        }
+
+        .notfound__logo {
+            display: flex;
+            align-items: center;
+            gap: var(--sp-2);
+            font-family: var(--font-display);
+            font-size: var(--text-base);
+            font-weight: var(--weight-black);
+            color: var(--white);
+        }
+
+        .notfound__logo-mark {
+            width: 28px;
+            height: 28px;
+            background: var(--orange);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            font-weight: var(--weight-black);
+            color: var(--white);
+        }
+
+        .notfound__logo span {
+            color: var(--orange);
+        }
+    </style>
+</head>
+
+<body class="bg-black page-loaded">
+
+    <nav class="nav" id="nav">
+        <div class="container nav__inner">
+            <a href="/" class="nav__logo">
+                <img src="assets/images/Logo.png" alt="Haus of DADA logo - Branding and Marketing Agency in Berlin" style="height:60px; width:auto; object-fit:contain;">
+            </a>
+            
+            <div class="nav__links">
+                <a href="/" class="nav__link" data-i18n="nav_home">Home</a>
+                <a href="/about" class="nav__link" data-i18n="nav_about">About</a>
+                            <!-- Services mega-menu -->
+                <div class="nav__item">
+                  <button class="nav__item-trigger" aria-haspopup="true" aria-expanded="false">
+                    <span data-i18n="nav_services">Services</span>
+                    <svg class="nav__item-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                  </button>
+                  <div class="mega-menu" role="menu">
+                    <div class="mega-menu__grid">
+                      <a href="/services/software-development-berlin" class="mega-card" role="menuitem"><div class="mega-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg></div><div class="mega-card__content"><div class="mega-card__title" data-i18n="nav_sw_title">Software Development</div><div class="mega-card__desc" data-i18n="nav_sw_desc" data-i18n-html="true">Web apps, SaaS, integrations &amp; AI automation</div><div class="mega-card__price" data-i18n="nav_sw_price" data-i18n-html="true">Fixed-price quote</div></div></a>
+                      <a href="/services/app-development-berlin" class="mega-card" role="menuitem"><div class="mega-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg></div><div class="mega-card__content"><div class="mega-card__title" data-i18n="nav_app_title">App Development</div><div class="mega-card__desc" data-i18n="nav_app_desc" data-i18n-html="true">iOS &amp; Android apps from one codebase</div><div class="mega-card__price" data-i18n="nav_app_price" data-i18n-html="true">Fixed-price quote</div></div></a>
+                      <a href="/services/social-media-marketing-berlin" class="mega-card" role="menuitem"><div class="mega-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/></svg></div><div class="mega-card__content"><div class="mega-card__title" data-i18n="nav_smm_title">Social Media Marketing</div><div class="mega-card__desc" data-i18n="nav_smm_desc" data-i18n-html="true">Content, community &amp; ads for Instagram, TikTok, LinkedIn</div><div class="mega-card__price" data-i18n="nav_smm_price" data-i18n-html="true">From &euro;499/mo</div></div></a>
+                      <a href="/services/branding-berlin" class="mega-card" role="menuitem">
+                        <div class="mega-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+                        <div class="mega-card__content"><div class="mega-card__title" data-i18n="t_e7e548642f">Branding &amp; Identity</div><div class="mega-card__desc" data-i18n="t_87488bf350">Logo, brand system, visual identity &amp; guidelines</div><div class="mega-card__price" data-i18n="t_a1d8fbebe4">From &euro;999</div></div>
+                      </a>
+                      <a href="/services/ui-ux-design-berlin" class="mega-card" role="menuitem">
+                        <div class="mega-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></div>
+                        <div class="mega-card__content"><div class="mega-card__title" data-i18n="t_70e7938862">UI/UX &amp; Product Design</div><div class="mega-card__desc" data-i18n="t_21c92f58d9">Wireframes, prototypes, user-tested interfaces</div><div class="mega-card__price" data-i18n="t_536a5a9b7c">From &euro;499</div></div>
+                      </a>
+                      <a href="/services/web-development-berlin" class="mega-card" role="menuitem">
+                        <div class="mega-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+                        <div class="mega-card__content"><div class="mega-card__title" data-i18n="t_d852eaa791">Web Design &amp; Dev</div><div class="mega-card__desc" data-i18n="t_ffc19b6b4b">Pixel-perfect, fast &amp; SEO-ready websites</div><div class="mega-card__price" data-i18n="t_a1d8fbebe4">From &euro;999</div></div>
+                      </a>
+                      <a href="/services/motion-graphics-berlin" class="mega-card" role="menuitem">
+                        <div class="mega-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+                        <div class="mega-card__content"><div class="mega-card__title" data-i18n="t_06cf2ab056">Motion Graphics</div><div class="mega-card__desc" data-i18n="t_02d04cd5a4">Brand animations, reels &amp; explainer videos</div><div class="mega-card__price" data-i18n="t_0abdceb5af">From &euro;499/reel</div></div>
+                      </a>
+                      <a href="/services/commercial-production-berlin" class="mega-card" role="menuitem">
+                        <div class="mega-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg></div>
+                        <div class="mega-card__content"><div class="mega-card__title" data-i18n="t_51a7fb4d3d">Commercial Production</div><div class="mega-card__desc" data-i18n="t_be19e2a2b5">In-house shoots, photography &amp; brand films</div><div class="mega-card__price" data-i18n="t_ba4c62f2a8">From &euro;999/day</div></div>
+                      </a>
+                      <a href="/services/digital-marketing-berlin" class="mega-card" role="menuitem">
+                        <div class="mega-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+                        <div class="mega-card__content"><div class="mega-card__title" data-i18n="t_135526e5da">Digital Marketing</div><div class="mega-card__desc" data-i18n="t_137e57b86e">SEO, paid ads, social strategy &amp; analytics</div><div class="mega-card__price" data-i18n="t_32005eda11">From &euro;499/mo</div></div>
+                      </a>
+                    </div>
+                    <div class="mega-menu__footer" data-i18n="t_65617888ab" data-i18n-html="true">
+                      <span class="mega-menu__footer-text">&#9889; Fast delivery &middot; Free discovery call</span>
+                      <a href="/services" class="mega-menu__footer-cta">View all services &rarr;</a>
+                    </div>
+                  </div>
+                </div>
+
+                <a href="/projects" class="nav__link" data-i18n="nav_projects">Projects</a>
+                <a href="/blog" class="nav__link" data-i18n="nav_blog">Blog</a>
+                <a href="/contact" class="nav__link" data-i18n="nav_contact">Contact</a>
+            </div>
+
+            <a href="/contact" class="btn btn--primary nav__cta" aria-label="Let's Talk - start a project with Haus of DADA" data-i18n="nav_cta">Let's Talk</a>
+
+            <div class="nav__lang" id="nav-lang" role="group" aria-label="Language selector">
+                <button class="nav__lang-btn active" data-lang="de" aria-pressed="true" title="Deutsch">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480"><path fill="#ffce00" d="M0 320h640v160H0z"/><path d="M0 0h640v160H0z"/><path fill="#d00" d="M0 160h640v160H0z"/></svg>
+                </button>
+                <button class="nav__lang-btn" data-lang="en" aria-pressed="false" title="English">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480"><path fill="#012169" d="M0 0h640v480H0z"/><path fill="#FFF" d="m75 0 244 181L562 0h78v62L400 241l240 178v61h-76L320 301 78 480H0v-60l239-178L0 64V0h75z"/><path fill="#C8102E" d="m424 281 216 159v40L369 281h55zM640 0v3L391 191l2-44L590 0h50zM0 0l239 176h-60L0 31V0zM0 480v-4l249-184-2 45L48 480H0z"/><path fill="#FFF" d="M241 0v480h160V0H241zM0 160v160h640V160H0z"/><path fill="#C8102E" d="M281 0v480h80V0h-80zM0 200v80h640v-80H0z"/></svg>
+                </button>
+                <button class="nav__lang-btn" data-lang="fr" aria-pressed="false" title="Français">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480"><path fill="#fff" d="M0 0h640v480H0z"/><path fill="#00267f" d="M0 0h213.3v480H0z"/><path fill="#f31830" d="M426.7 0H640v480H426.7z"/></svg>
+                </button>
+            </div>
+
+            <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" type="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <!-- Scroll Progress -->
+        <div class="nav__progress" id="nav-progress"></div>
+
+        <!-- MOBILE MENU -->
+        <div class="nav__mobile" id="mobile-menu" aria-hidden="true">
+            <div class="nav__mobile-bg"></div>
+            <nav class="nav__mobile-links">
+                <a href="/" class="nav__mobile-link" style="--i:0" data-i18n="nav_home">Home</a>
+                <a href="/about" class="nav__mobile-link" style="--i:1" data-i18n="nav_about">About</a>
+                            <!-- Services accordion -->
+            <div class="nav__mobile-item" style="--i:2">
+              <button class="nav__mobile-item-trigger" style="--i:2">
+                <span data-i18n="nav_services">Services</span>
+                <svg class="nav__mobile-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="nav__mobile-sub">
+                <a href="/services/software-development-berlin" class="nav__mobile-sub-link"><div class="nav__mobile-sub-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg></div><span data-i18n="nav_sw_title">Software Development</span></a>
+                <a href="/services/app-development-berlin" class="nav__mobile-sub-link"><div class="nav__mobile-sub-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg></div><span data-i18n="nav_app_title">App Development</span></a>
+                <a href="/services/social-media-marketing-berlin" class="nav__mobile-sub-link"><div class="nav__mobile-sub-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/></svg></div><span data-i18n="nav_smm_title">Social Media Marketing</span></a>
+                <a href="/services/branding-berlin" class="nav__mobile-sub-link"><div class="nav__mobile-sub-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div><span data-i18n="t_e7e548642f">Branding &amp; Identity</span></a>
+                <a href="/services/ui-ux-design-berlin" class="nav__mobile-sub-link"><div class="nav__mobile-sub-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></div><span data-i18n="t_70e7938862">UI/UX &amp; Product Design</span></a>
+                <a href="/services/web-development-berlin" class="nav__mobile-sub-link"><div class="nav__mobile-sub-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div><span data-i18n="t_d852eaa791">Web Design &amp; Dev</span></a>
+                <a href="/services/motion-graphics-berlin" class="nav__mobile-sub-link"><div class="nav__mobile-sub-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div><span data-i18n="t_06cf2ab056">Motion Graphics</span></a>
+                <a href="/services/commercial-production-berlin" class="nav__mobile-sub-link"><div class="nav__mobile-sub-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg></div><span data-i18n="t_51a7fb4d3d">Commercial Production</span></a>
+                <a href="/services/digital-marketing-berlin" class="nav__mobile-sub-link"><div class="nav__mobile-sub-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><span data-i18n="t_135526e5da">Digital Marketing</span></a>
+                <a href="/services" class="nav__mobile-sub-link" style="color: var(--orange);"><div class="nav__mobile-sub-icon" style="background: rgba(255,66,0,0.2);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div><span data-i18n="t_33bf2fec63">View All Services</span></a>
+              </div>
+            </div>
+                <a href="/projects" class="nav__mobile-link" style="--i:3" data-i18n="nav_projects">Projects</a>
+                <a href="/blog" class="nav__mobile-link" style="--i:4" data-i18n="nav_blog">Blog</a>
+                <a href="/contact" class="nav__mobile-link" style="--i:5" data-i18n="nav_contact">Contact</a>
+            </nav>
+            <div class="nav__mobile-footer">
+                <div class="nav__lang nav__lang--mobile" role="group" aria-label="Language selector">
+                    <button class="nav__lang-btn active" data-lang="de" aria-pressed="true" title="Deutsch">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480"><path fill="#ffce00" d="M0 320h640v160H0z"/><path d="M0 0h640v160H0z"/><path fill="#d00" d="M0 160h640v160H0z"/></svg>
+                    </button>
+                    <button class="nav__lang-btn" data-lang="en" aria-pressed="false" title="English">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480"><path fill="#012169" d="M0 0h640v480H0z"/><path fill="#FFF" d="m75 0 244 181L562 0h78v62L400 241l240 178v61h-76L320 301 78 480H0v-60l239-178L0 64V0h75z"/><path fill="#C8102E" d="m424 281 216 159v40L369 281h55zM640 0v3L391 191l2-44L590 0h50zM0 0l239 176h-60L0 31V0zM0 480v-4l249-184-2 45L48 480H0z"/><path fill="#FFF" d="M241 0v480h160V0H241zM0 160v160h640V160H0z"/><path fill="#C8102E" d="M281 0v480h80V0h-80zM0 200v80h640v-80H0z"/></svg>
+                    </button>
+                    <button class="nav__lang-btn" data-lang="fr" aria-pressed="false" title="Français">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480"><path fill="#fff" d="M0 0h640v480H0z"/><path fill="#00267f" d="M0 0h213.3v480H0z"/><path fill="#f31830" d="M426.7 0H640v480H426.7z"/></svg>
+                    </button>
+                </div>
+                <a href="/contact" class="btn btn--primary nav__mobile-cta" aria-label="Let's Talk - start a project with Haus of DADA"><span data-i18n="nav_cta">Let's Talk</span> →</a>
+                <div class="nav__mobile-info">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--orange);"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    <span>vision@hausofdada.com</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="notfound">
+        <!-- Background -->
+        <div class="notfound__bg">
+            <div class="notfound__blob notfound__blob--1"></div>
+            <div class="notfound__blob notfound__blob--2"></div>
+        </div>
+
+        <!-- Ghost number behind content -->
+        <div class="notfound__ghost" aria-hidden="true">404</div>
+
+        <!-- Main content -->
+        <div class="notfound__inner">
+            <div class="notfound__label" data-i18n="error_label">Error</div>
+
+            <div class="notfound__code">4<span>0</span>4</div>
+
+            <h1 class="notfound__title" data-i18n="error_title">This page took a creative break.</h1>
+
+            <p class="notfound__desc" data-i18n="error_desc">
+                The page you're looking for doesn't exist, was moved, or is still being designed.
+                Let's get you somewhere useful.
+            </p>
+
+            <div class="notfound__actions">
+                <a href="/" class="btn btn--primary" aria-label="Go back to the Haus of DADA home page" data-i18n="error_back">
+                    Back to Home
+                    <span class="btn__arrow">→</span>
+                </a>
+                <a href="/contact" class="btn btn--ghost" aria-label="Contact Haus of DADA" data-i18n="error_contact">Contact Us</a>
+            </div>
+
+            <div class="notfound__links">
+                <span class="notfound__links-label" data-i18n="error_try">Or try</span>
+                <a href="/about" class="notfound__link" data-i18n="nav_about">About</a>
+                <a href="/services" class="notfound__link" data-i18n="nav_services">Services</a>
+                <a href="/projects" class="notfound__link" data-i18n="nav_projects">Projects</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Chatbot Widget -->
+    <link rel="stylesheet" href="chatbot/chatbot.css">
+    <script type="module" src="chatbot/chatbot.js"></script>
+</body>
+
+</html>

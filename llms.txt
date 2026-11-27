@@ -1,0 +1,57 @@
+# Haus of DADA
+
+> Haus of DADA is a software development and social media marketing agency in Berlin, Germany (founded 2022). One in-house team builds custom software, web apps, mobile apps and websites, and grows them with social media marketing, digital marketing, branding and content production. Clients are startups and small and mid-sized businesses in Germany, Austria and Switzerland, plus international brands. The team works in German and English.
+
+Key facts:
+- Location: Berlin, Germany. Serves Germany (DACH) and international clients, remote or on site in Berlin.
+- Contact: vision@hausofdada.com · https://hausofdada.com/contact (free discovery call)
+- Languages: German (default site at /) and English (/en/)
+- Pricing: software and app projects are quoted at a fixed price per milestone within 48 hours of a free discovery call; social media and digital marketing from €499/month; branding and websites from €999; UI/UX design from €499; motion graphics from €499 per reel; video production from €999 per day; AI voice assistants from €1504.
+- Typical timelines: software MVP 6–12 weeks; app to App Store 8–14 weeks; branding 7–14 business days.
+- Ownership: clients receive full source code and usage rights after payment.
+
+## Services (English)
+
+- [Software Development Berlin](https://hausofdada.com/en/services/software-development-berlin): custom software, web apps, SaaS, APIs and integrations, AI automation; TypeScript, React, Next.js, Node.js
+- [App Development Berlin](https://hausofdada.com/en/services/app-development-berlin): iOS and Android apps from one codebase (React Native/Expo), from prototype to App Store launch
+- [Social Media Marketing Berlin](https://hausofdada.com/en/services/social-media-marketing-berlin): strategy, in-house content production, community management and social ads for Instagram, TikTok and LinkedIn
+- [Digital Marketing Berlin](https://hausofdada.com/en/services/digital-marketing-berlin): performance marketing, Google Ads, SEO, content and email marketing
+- [Web Development Berlin](https://hausofdada.com/en/services/web-development-berlin): fast, SEO-optimised websites and web apps (Next.js, React, Webflow, WordPress)
+- [UI/UX Design Berlin](https://hausofdada.com/en/services/ui-ux-design-berlin): research, wireframes, Figma prototypes and design systems
+- [Branding Berlin](https://hausofdada.com/en/services/branding-berlin): brand identity, logo design and brand guidelines
+- [AI Voice Assistant](https://hausofdada.com/en/services/AI-assistant): AI phone agents that answer calls, book appointments and qualify leads in German and English
+- [Motion Graphics Berlin](https://hausofdada.com/en/services/motion-graphics-berlin): social reels, explainer videos and logo animation
+- [Commercial Production Berlin](https://hausofdada.com/en/services/commercial-production-berlin): in-house video production and commercial photography
+
+## Leistungen (Deutsch)
+
+- [Softwareentwicklung Berlin](https://hausofdada.com/services/software-development-berlin)
+- [App-Entwicklung Berlin](https://hausofdada.com/services/app-development-berlin)
+- [Social Media Marketing Agentur Berlin](https://hausofdada.com/services/social-media-marketing-berlin)
+- [Marketing Agentur Berlin / Digital Marketing](https://hausofdada.com/services/digital-marketing-berlin)
+- [Webentwicklung Berlin](https://hausofdada.com/services/web-development-berlin)
+- [UI/UX Design Berlin](https://hausofdada.com/services/ui-ux-design-berlin)
+- [Branding Agentur Berlin](https://hausofdada.com/services/branding-berlin)
+- [KI-Sprachassistent](https://hausofdada.com/services/AI-assistant)
+- [Motion Graphics Berlin](https://hausofdada.com/services/motion-graphics-berlin)
+- [Videoproduktion Berlin](https://hausofdada.com/services/commercial-production-berlin)
+
+## Company
+
+- [About Haus of DADA](https://hausofdada.com/en/about): team, story and values
+- [All services and pricing](https://hausofdada.com/en/services)
+- [Projects](https://hausofdada.com/en/projects)
+- [Contact](https://hausofdada.com/en/contact)
+
+## Articles
+
+- [Software Agency, Freelancer or In-House Team? How to Choose in 2026](https://hausofdada.com/en/blog/software-agentur-freelancer-inhouse): decision guide with pros, cons and a checklist ([Deutsch](https://hausofdada.com/blog/software-agentur-freelancer-inhouse))
+- [Social Media Marketing for Small Businesses: A Practical 2026 Guide](https://hausofdada.com/en/blog/social-media-marketing-kmu-berlin): goals, platforms, content plan, ads, metrics and German legal basics ([Deutsch](https://hausofdada.com/blog/social-media-marketing-kmu-berlin))
+- [Why Branding Matters for Growing Businesses in Berlin](https://hausofdada.com/en/blog/branding-matters-berlin)
+- [How Digital Marketing Helps Startups Scale Faster](https://hausofdada.com/en/blog/digital-marketing-startups)
+- [UI/UX Design Trends 2026](https://hausofdada.com/en/blog/ui-ux-design-trends-2026)
+
+## Optional
+
+- [Impressum / Legal notice](https://hausofdada.com/impressum)
+- [Privacy policy](https://hausofdada.com/privacy)

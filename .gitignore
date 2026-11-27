@@ -1,0 +1,14 @@
+.DS_Store
+node_modules
+dist/
+.vercel
+.env
+*.log
+.gemini/
+.tempmediaStorage/
+*.md
+!DADA_STUDIO_STATUS_REPORT.md
+
+.vercel
+.env*.local
+.env*

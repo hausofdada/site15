@@ -1,0 +1,785 @@
+{
+  "_comment": "Per-language <title>/<meta description> for pages whose head has no data-i18n keys, and German/English pairs for text inside JSON-LD structured data. Used by scripts/build.js.",
+  "meta": {
+    "/blog/branding-matters-berlin": {
+      "de": {
+        "title": "Warum Branding für wachsende Unternehmen in Berlin entscheidend ist | Haus of DADA Blog",
+        "description": "Erfahren Sie, warum eine starke Markenidentität die wichtigste Investition für wachsende Unternehmen in Berlin ist – und wie sie sich direkt auf Umsatz, Vertrauen und Wettbewerbsposition auswirkt."
+      },
+      "en": {
+        "title": "Why Branding Matters for Growing Businesses in Berlin | Haus of DADA Blog",
+        "description": "Why a strong brand identity is the most important investment for growing businesses in Berlin – and how it directly drives revenue, trust and competitive positioning."
+      }
+    },
+    "/blog/digital-marketing-startups": {
+      "de": {
+        "title": "Wie Digital Marketing Startups hilft, schneller zu skalieren | Haus of DADA Blog",
+        "description": "Die Digital-Marketing-Strategien, mit denen Berliner Startups schneller skalieren – von Paid Social und Google Ads bis zu Content Marketing, SEO und E-Mail-Funnels."
+      },
+      "en": {
+        "title": "How Digital Marketing Helps Startups Scale Faster | Haus of DADA Blog",
+        "description": "The digital marketing strategies that help Berlin startups scale faster – from paid social and Google Ads to content marketing, SEO and email funnels."
+      }
+    },
+    "/blog/ui-ux-design-trends-2026": {
+      "de": {
+        "title": "UI/UX-Design-Trends 2026: Was jede Marke wissen sollte | Haus of DADA Blog",
+        "description": "Von KI-nativen Interfaces bis zu Spatial Design und Micro-Animationen – die UI/UX-Design-Trends, die digitale Produkte 2026 prägen, und wie Berliner Marken vorne bleiben."
+      },
+      "en": {
+        "title": "UI/UX Design Trends 2026: What Every Brand Should Know | Haus of DADA Blog",
+        "description": "From AI-native interfaces to spatial design and micro-animation systems – the UI/UX design trends shaping digital products in 2026, and how to implement them."
+      }
+    },
+    "/configurator": {
+      "de": {
+        "title": "3D-Produktkonfigurator | Haus of DADA Berlin",
+        "description": "Interaktive 3D-Produktkonfiguratoren von Haus of DADA: Produkte in Echtzeit-3D drehen, anpassen und visualisieren – individuell für Ihren Onlineshop entwickelt."
+      },
+      "en": {
+        "title": "3D Product Configurator | Haus of DADA Berlin",
+        "description": "Interactive 3D product configurators by Haus of DADA: rotate, customise and visualise products in real-time 3D – built for your online store."
+      }
+    },
+    "/services/branding-berlin": {
+      "de": {
+        "title": "Branding Agentur Berlin | Markenidentität & Logo-Design | Haus of DADA",
+        "description": "Branding-Agentur in Berlin: mutige Markenidentitäten mit Logo, visuellem System und Brand Guidelines für Startups und wachsende Unternehmen in Deutschland. Ab €999."
+      },
+      "en": {
+        "title": "Branding Agency Berlin | Brand Identity & Logo Design | Haus of DADA",
+        "description": "Branding agency in Berlin: bold brand identities with logo, visual system and brand guidelines for startups and growing businesses in Germany. From €999."
+      }
+    },
+    "/services/commercial-production-berlin": {
+      "de": {
+        "title": "Videoproduktion & Werbefotografie Berlin | Haus of DADA",
+        "description": "Inhouse-Videoproduktion und Werbefotografie in Berlin: Konzept, Dreh, Regie und Postproduktion für Markencontent in Kinoqualität. Ab €999/Tag."
+      },
+      "en": {
+        "title": "Video Production & Commercial Photography Berlin | Haus of DADA",
+        "description": "In-house video production and commercial photography in Berlin: concept, shoot, direction and post-production for cinema-grade brand content. From €999/day."
+      }
+    },
+    "/services/digital-marketing-berlin": {
+      "de": {
+        "title": "Marketing Agentur Berlin | Digital & Performance Marketing | Haus of DADA",
+        "description": "Digital-Marketing-Agentur in Berlin: Paid Social, Google Ads, SEO, Content und E-Mail – kombiniert mit eigener Creative-Produktion für messbares Wachstum. Ab €499/Monat."
+      },
+      "en": {
+        "title": "Digital Marketing Agency Berlin | Performance Marketing | Haus of DADA",
+        "description": "Digital marketing agency in Berlin: paid social, Google Ads, SEO, content and email – combined with in-house creative production for measurable growth. From €499/month."
+      }
+    },
+    "/services/motion-graphics-berlin": {
+      "de": {
+        "title": "Motion Graphics Agentur Berlin | Animation & Erklärvideos | Haus of DADA",
+        "description": "Motion-Graphics-Agentur in Berlin: Social-Media-Reels, animierte Erklärvideos, Logo-Animationen und 2D/3D-Motion-Content, komplett inhouse produziert. Ab €499/Reel."
+      },
+      "en": {
+        "title": "Motion Graphics Agency Berlin | Animation & Explainer Videos | Haus of DADA",
+        "description": "Motion graphics agency in Berlin: social media reels, animated explainer videos, logo animations and 2D/3D motion content, produced fully in-house. From €499/reel."
+      }
+    },
+    "/services/ui-ux-design-berlin": {
+      "de": {
+        "title": "UI/UX Design Agentur Berlin | App- & Produktdesign | Haus of DADA",
+        "description": "UI/UX-Designagentur in Berlin: intuitive, conversion-optimierte Interfaces für Apps, SaaS-Dashboards und Websites. Figma-first und nutzerzentriert. Ab €499."
+      },
+      "en": {
+        "title": "UI/UX Design Agency Berlin | App & Product Design | Haus of DADA",
+        "description": "UI/UX design agency in Berlin: intuitive, conversion-optimised interfaces for apps, SaaS dashboards and websites. Figma-first and user-centred. From €499."
+      }
+    },
+    "/services/web-development-berlin": {
+      "de": {
+        "title": "Webentwicklung Agentur Berlin | Websites & Web-Apps | Haus of DADA",
+        "description": "Webentwicklung in Berlin: schnelle, SEO-optimierte Websites und Web-Apps mit Next.js, React, Webflow oder WordPress – Lighthouse 90+. Ab €999."
+      },
+      "en": {
+        "title": "Web Development Agency Berlin | Websites & Web Apps | Haus of DADA",
+        "description": "Web development in Berlin: fast, SEO-optimised websites and web apps built with Next.js, React, Webflow or WordPress – Lighthouse 90+. From €999."
+      }
+    },
+    "/services/software-development-berlin": {
+      "de": {
+        "title": "Softwareentwicklung Berlin | Individuelle Software & Web-Apps | Haus of DADA",
+        "description": "Software-Agentur in Berlin: individuelle Software, Web-Apps, SaaS, Schnittstellen und KI-Automatisierung – von der Idee bis zum Betrieb, mit Festpreis-Angebot nach kostenlosem Erstgespräch."
+      },
+      "en": {
+        "title": "Software Development Agency Berlin | Custom Software & Web Apps | Haus of DADA",
+        "description": "Software agency in Berlin: custom software, web apps, SaaS, integrations and AI automation – from idea to production, with a fixed-price quote after a free discovery call."
+      }
+    },
+    "/services/app-development-berlin": {
+      "de": {
+        "title": "App-Entwicklung Berlin | iOS- & Android-Apps | Haus of DADA",
+        "description": "App-Agentur in Berlin: iOS- und Android-Apps aus einer Codebasis – von UX-Design und Prototyp über Entwicklung bis zum App-Store-Launch. Festpreis-Angebot nach kostenlosem Erstgespräch."
+      },
+      "en": {
+        "title": "App Development Agency Berlin | iOS & Android Apps | Haus of DADA",
+        "description": "App development agency in Berlin: iOS and Android apps from one codebase – from UX design and prototype to development and App Store launch. Fixed-price quote after a free call."
+      }
+    },
+    "/services/social-media-marketing-berlin": {
+      "de": {
+        "title": "Social Media Marketing Agentur Berlin | Instagram, TikTok & LinkedIn | Haus of DADA",
+        "description": "Social-Media-Agentur in Berlin: Strategie, Content-Produktion, Community Management und Social Ads für Instagram, TikTok und LinkedIn – mit eigenem Inhouse-Kreativteam. Ab €499/Monat."
+      },
+      "en": {
+        "title": "Social Media Marketing Agency Berlin | Instagram, TikTok & LinkedIn | Haus of DADA",
+        "description": "Social media agency in Berlin: strategy, content production, community management and social ads for Instagram, TikTok and LinkedIn – with an in-house creative team. From €499/month."
+      }
+    },
+    "/blog/software-agentur-freelancer-inhouse": {
+      "de": {
+        "title": "Software-Agentur, Freelancer oder Inhouse-Team? So entscheiden Sie richtig | Haus of DADA",
+        "description": "Software-Agentur, Freelancer oder eigenes Entwicklerteam? Vor- und Nachteile, die richtigen Fragen und eine klare Entscheidungshilfe für Startups und KMU in Deutschland."
+      },
+      "en": {
+        "title": "Software Agency, Freelancer or In-House Team? How to Choose | Haus of DADA",
+        "description": "Software agency, freelancer or your own developers? Pros and cons, the right questions to ask and a clear decision guide for startups and SMEs in Germany."
+      }
+    },
+    "/blog/social-media-marketing-kmu-berlin": {
+      "de": {
+        "title": "Social Media Marketing für KMU: Der praktische Leitfaden 2026 | Haus of DADA",
+        "description": "Social Media Marketing für kleine und mittlere Unternehmen: Ziele, Plattformwahl, Content-Plan, Produktion, Ads, Kennzahlen und Rechtliches in Deutschland – Schritt für Schritt."
+      },
+      "en": {
+        "title": "Social Media Marketing for Small Businesses: A Practical 2026 Guide | Haus of DADA",
+        "description": "Social media marketing for small and mid-sized businesses: goals, choosing platforms, content planning, production, ads, metrics and German legal basics – step by step."
+      }
+    }
+  },
+  "jsonld": [
+    [
+      "Über uns | Haus of DADA",
+      "About Us | Haus of DADA"
+    ],
+    [
+      "Start",
+      "Home"
+    ],
+    [
+      "Über uns",
+      "About"
+    ],
+    [
+      "Blog | Haus of DADA – Design & Marketing Berlin",
+      "Blog | Haus of DADA – Design & Marketing Berlin"
+    ],
+    [
+      "Warum Branding für wachsende Unternehmen in Berlin entscheidend ist",
+      "Why Branding Matters for Growing Businesses in Berlin"
+    ],
+    [
+      "Wie Digital Marketing Startups hilft, schneller zu skalieren",
+      "How Digital Marketing Helps Startups Scale Faster"
+    ],
+    [
+      "UI/UX-Design-Trends 2026",
+      "UI/UX Design Trends 2026"
+    ],
+    [
+      "Erfahren Sie, warum eine starke Markenidentität die wichtigste Investition für wachsende Unternehmen in Berlin ist.",
+      "Why a strong brand identity is the most important investment for growing businesses in Berlin."
+    ],
+    [
+      "Markenidentität",
+      "Brand identity"
+    ],
+    [
+      "Branding Agentur Berlin",
+      "Branding agency Berlin"
+    ],
+    [
+      "Die genauen Digital-Marketing-Strategien, die Berliner Startups helfen, schneller zu skalieren.",
+      "The digital marketing strategies that help Berlin startups scale faster."
+    ],
+    [
+      "UI/UX Design Trends 2026: Was jede Marke wissen sollte",
+      "UI/UX Design Trends 2026: What Every Brand Should Know"
+    ],
+    [
+      "Entdecken Sie die UI/UX-Design-Trends, die digitale Produkte in 2026 prägen.",
+      "The UI/UX design trends shaping digital products in 2026."
+    ],
+    [
+      "Produktdesign",
+      "Product Design"
+    ],
+    [
+      "Kontakt | Haus of DADA – Kreativagentur Berlin",
+      "Contact | Haus of DADA – Creative Agency Berlin"
+    ],
+    [
+      "Kontakt",
+      "Contact"
+    ],
+    [
+      "Kreativstudio aus Berlin für Branding, UI/UX, Motion Graphics, Webentwicklung & Commercial Production.",
+      "Berlin-based creative studio offering branding, UI/UX, motion graphics, web development & commercial production."
+    ],
+    [
+      "Kreativagentur aus Berlin — Branding, UI/UX, Motion Graphics, Webentwicklung & Commercial Production.",
+      "Creative agency from Berlin — branding, UI/UX, motion graphics, web development & commercial production."
+    ],
+    [
+      "Deutschland",
+      "Germany"
+    ],
+    [
+      "Österreich",
+      "Austria"
+    ],
+    [
+      "Schweiz",
+      "Switzerland"
+    ],
+    [
+      "Markenidentität & Branding",
+      "Brand Identity"
+    ],
+    [
+      "Webdesign",
+      "Web Design"
+    ],
+    [
+      "Webentwicklung",
+      "Web Development"
+    ],
+    [
+      "Werbefotografie",
+      "Commercial Photography"
+    ],
+    [
+      "Digitale Strategie",
+      "Digital Strategy"
+    ],
+    [
+      "Social-Media-Marketing",
+      "Social Media Marketing"
+    ],
+    [
+      "Kreativstudio aus Berlin für Branding, UI/UX, Motion Graphics, Webentwicklung & Commercial Production. Mutige Arbeit. Schnelle Lieferung. Ab €999.",
+      "Berlin-based creative studio offering branding, UI/UX, motion graphics, web development & commercial production. Bold work. Fast delivery. From €999."
+    ],
+    [
+      "Haus of DADA | Kreativagentur, Branding & Marketing Agentur Berlin",
+      "Haus of DADA | Branding & Marketing Agency Berlin"
+    ],
+    [
+      "Kreativagentur aus Berlin — Branding, UI/UX, Motion Graphics, Webentwicklung & Commercial Production. Ab €999.",
+      "Creative agency from Berlin — branding, UI/UX, motion graphics, web development & commercial production. From €999."
+    ],
+    [
+      "Wie lange dauert ein Projekt?",
+      "How long does a project take?"
+    ],
+    [
+      "Die meisten Projekte sind in 7–14 Werktagen abgeschlossen. Express-Lieferung ist möglich.",
+      "Most projects complete in 7–14 business days. Rush delivery is available."
+    ],
+    [
+      "Bietet ihr Videoproduktion inhouse an?",
+      "Do you offer in-house video production?"
+    ],
+    [
+      "Ja – wir haben ein eigenes Inhouse-Team für Werbedrehs, Produktfotografie und Markenfilme.",
+      "Yes - we have a dedicated in-house team for commercial shoots, product photography, and brand films."
+    ],
+    [
+      "Kann ich Korrekturen anfordern?",
+      "Can I request revisions?"
+    ],
+    [
+      "Ja – jedes Paket enthält strukturierte Korrekturschleifen.",
+      "Yes - every package includes structured revision rounds."
+    ],
+    [
+      "Arbeitet ihr mit internationalen Kunden?",
+      "Do you work with international clients?"
+    ],
+    [
+      "Ja. Wir arbeiten mit Marken in Europa, Asien und Amerika.",
+      "Yes. We work with brands across Europe, Asia, and the Americas."
+    ],
+    [
+      "Unsere Arbeiten | Haus of DADA – Kreativprojekte Berlin",
+      "Our Work | Haus of DADA – Creative Projects Berlin"
+    ],
+    [
+      "Projekte",
+      "Projects"
+    ],
+    [
+      "Leistungen | Haus of DADA – Kreativagentur Berlin",
+      "Services | Haus of DADA – Creative Agency Berlin"
+    ],
+    [
+      "Leistungen",
+      "Services"
+    ],
+    [
+      "Kreative Leistungen – Haus of DADA Berlin",
+      "Creative Services – Haus of DADA Berlin"
+    ],
+    [
+      "Webentwicklung Berlin",
+      "Web Development Berlin"
+    ],
+    [
+      "KI-Sprachassistent",
+      "AI Voice Assistant"
+    ],
+    [
+      "KI-Telefonagent Berlin",
+      "AI Calling Agent Berlin"
+    ],
+    [
+      "Intelligente KI-Telefonagenten, die in Ihrem Namen sprechen, echte Gespräche führen, Fragen beantworten, Termine vereinbaren und Leads qualifizieren.",
+      "Intelligent AI calling agents that speak on your behalf, handle real conversations, answer questions, schedule appointments, and qualify leads."
+    ],
+    [
+      "KI-Sprachassistent Berlin",
+      "AI Voice Assistant Berlin"
+    ],
+    [
+      "Was kostet ein KI-Sprachassistent?",
+      "How much does an AI Voice Assistant cost?"
+    ],
+    [
+      "Unsere KI-Sprachassistenten starten ab €1504 und werden vollständig auf Ihr Unternehmen zugeschnitten.",
+      "Our AI Voice Assistant projects start from €1504, fully customized for your business needs."
+    ],
+    [
+      "Was kann der KI-Telefonagent?",
+      "What can the AI Calling Agent do?"
+    ],
+    [
+      "Er nimmt eingehende Anrufe an, führt ausgehende Anrufe, bucht Termine, beantwortet häufige Fragen und qualifiziert Leads – in natürlicher Sprache.",
+      "It handles inbound and outbound calls, books appointments, answers FAQs, and qualifies leads naturally."
+    ],
+    [
+      "Branding & Markenidentität",
+      "Branding & Brand Identity Design"
+    ],
+    [
+      "Branding & Corporate Design Berlin",
+      "Branding & Identity Design Berlin"
+    ],
+    [
+      "Vollständige Markenidentität: Logo-Design, visuelle Systeme, Brand Guidelines und Markenstrategie für Unternehmen in Berlin und Deutschland.",
+      "Complete brand identity: logo design, visual systems, brand guidelines and brand strategy for businesses in Berlin and Germany."
+    ],
+    [
+      "Was kostet eine Branding-Agentur in Berlin?",
+      "How much does a branding agency in Berlin cost?"
+    ],
+    [
+      "Bei Haus of DADA starten Branding-Pakete ab €999 für eine vollständige Markenidentität inkl. Logo, Farbsystem, Typografie und Brand Guidelines.",
+      "At Haus of DADA, branding packages start from €999 for a complete brand identity including logo, colour system, typography and brand guidelines."
+    ],
+    [
+      "Wie lange dauert ein Branding-Projekt?",
+      "How long does a branding project take?"
+    ],
+    [
+      "Die meisten Branding-Projekte werden in 7–14 Werktagen abgeschlossen. Express-Lieferung ist auf Anfrage möglich.",
+      "Most branding projects are completed in 7–14 business days. Express delivery is available on request."
+    ],
+    [
+      "Was ist in einem Branding-Paket enthalten?",
+      "What is included in a branding package?"
+    ],
+    [
+      "Unser Branding-Paket enthält: Logo-Suite (primär, sekundär, Icon), Farbpalette, Typografiesystem, Brand Guidelines (PDF + Figma), Geschäftsausstattung und Social Media Kit.",
+      "Our branding package includes: logo suite (primary, secondary, icon), colour palette, typography system, brand guidelines (PDF + Figma), stationery and a social media kit."
+    ],
+    [
+      "Bietet ihr auch Rebranding an?",
+      "Do you also offer rebranding?"
+    ],
+    [
+      "Ja — wir unterstützen sowohl neue Marken als auch etablierte Unternehmen, die ein Rebranding durchführen möchten.",
+      "Yes — we support both new brands and established businesses that want to rebrand."
+    ],
+    [
+      "Werbefotografie & Videoproduktion",
+      "Commercial Photography & Video Production"
+    ],
+    [
+      "Inhouse Commercial Fotografie und Videoproduktion in Berlin. Full Production von Pre-Production bis Post — Scripting, Shooting, Lieferung.",
+      "In-house commercial photography and video production in Berlin. Full production from pre-production to post — scripting, shooting, delivery."
+    ],
+    [
+      "Was kostet ein Shooting-Tag in Berlin?",
+      "How much does a shoot day in Berlin cost?"
+    ],
+    [
+      "Unsere Commercial-Production-Pakete starten ab €999 pro Tag inklusive Team, Equipment und Basis-Post-Produktion.",
+      "Our commercial production packages start from €999 per day including crew, equipment and basic post-production."
+    ],
+    [
+      "Habt ihr eigene Studio-Kapazitäten?",
+      "Do you have your own studio capacity?"
+    ],
+    [
+      "Ja — wir verfügen über ein inhouse Team für Commercial Shoots, Produktfotografie und Brand Films in Berlin.",
+      "Yes — we have an in-house team for commercial shoots, product photography and brand films in Berlin."
+    ],
+    [
+      "Digital Marketing & Strategie",
+      "Digital Marketing & Strategy"
+    ],
+    [
+      "Digital Marketing Services: Kampagnenstrategie, Paid Advertising, Content Marketing, SEO und E-Mail-Sequenzen für Unternehmen in Berlin und Deutschland.",
+      "Digital marketing services: campaign strategy, paid advertising, content marketing, SEO and email sequences for businesses in Berlin and Germany."
+    ],
+    [
+      "Was kostet Digital Marketing für Startups in Berlin?",
+      "How much does digital marketing for startups in Berlin cost?"
+    ],
+    [
+      "Unsere Digital-Marketing-Pakete starten ab €499 pro Monat und umfassen Strategie, Content und erste Kampagnen-Setups.",
+      "Our digital marketing packages start from €499 per month and include strategy, content and initial campaign setup."
+    ],
+    [
+      "Welche Kanäle deckt ihr ab?",
+      "Which channels do you cover?"
+    ],
+    [
+      "Wir decken Google Ads, Meta Ads, LinkedIn, E-Mail-Marketing, SEO und Content Marketing ab — je nach Zielsetzung und Zielgruppe.",
+      "We cover Google Ads, Meta Ads, LinkedIn, email marketing, SEO and content marketing — depending on your goals and audience."
+    ],
+    [
+      "Motion Graphics und Animation: Social-Media-Reels, 2D/3D-Animationen, animierte Erklärvideos und Brand-Motion-Pakete für Unternehmen in Berlin.",
+      "Motion graphics and animation: social media reels, 2D/3D animation, animated explainer videos and brand motion packages for businesses in Berlin."
+    ],
+    [
+      "Was kostet ein Motion-Graphics-Video?",
+      "How much does a motion graphics video cost?"
+    ],
+    [
+      "Unsere Motion-Graphics-Pakete starten ab €499 pro Reel. Komplexere Animationen und längere Formate werden individuell kalkuliert.",
+      "Our motion graphics packages start from €499 per reel. More complex animation and longer formats are quoted individually."
+    ],
+    [
+      "Wie lange dauert eine Motion-Graphics-Produktion?",
+      "How long does a motion graphics production take?"
+    ],
+    [
+      "Einfache Reels und Animationen werden in 5–7 Werktagen geliefert. Umfangreichere Projekte können 2–3 Wochen dauern.",
+      "Simple reels and animations are delivered in 5–7 business days. Larger projects can take 2–3 weeks."
+    ],
+    [
+      "UI/UX-Design & Produktdesign",
+      "UI/UX Design & Product Design"
+    ],
+    [
+      "UI/UX und Product Design Services: Wireframes, High-Fidelity Figma-Designs, interaktive Prototypen und Design Systems für Unternehmen in Berlin und Deutschland.",
+      "UI/UX and product design services: wireframes, high-fidelity Figma designs, interactive prototypes and design systems for businesses in Berlin and Germany."
+    ],
+    [
+      "Was kostet UI/UX Design in Berlin?",
+      "How much does UI/UX design in Berlin cost?"
+    ],
+    [
+      "Unsere UI/UX-Design-Projekte starten ab €499 für Wireframes und einfache Interface-Designs. Komplexe Produkte werden individuell berechnet.",
+      "Our UI/UX design projects start from €499 for wireframes and simple interface designs. Complex products are quoted individually."
+    ],
+    [
+      "Welche Tools verwendet ihr für UI/UX Design?",
+      "Which tools do you use for UI/UX design?"
+    ],
+    [
+      "Wir arbeiten primär mit Figma für Design und Prototyping, ergänzt durch FigJam für User Journey Mapping und Miro für Workshops.",
+      "We mainly work in Figma for design and prototyping, plus FigJam for user journey mapping and Miro for workshops."
+    ],
+    [
+      "Könnt ihr auch Design Handoff an Entwickler übernehmen?",
+      "Can you also handle the design handoff to developers?"
+    ],
+    [
+      "Ja — wir liefern vollständige Dev-Ready Figma-Files inklusive Component Libraries, Token-Dokumentation und Annotationen.",
+      "Yes — we deliver complete dev-ready Figma files including component libraries, token documentation and annotations."
+    ],
+    [
+      "Webdesign & Webentwicklung",
+      "Web Design & Development"
+    ],
+    [
+      "Custom Web Design und Development für Unternehmen in Berlin und Deutschland. Schnelle, SEO-optimierte Websites in Webflow, Next.js oder Vanilla HTML/CSS.",
+      "Custom web design and development for businesses in Berlin and Germany. Fast, SEO-optimised websites in Webflow, Next.js or vanilla HTML/CSS."
+    ],
+    [
+      "Was kostet eine professionelle Website in Berlin?",
+      "How much does a professional website in Berlin cost?"
+    ],
+    [
+      "Unsere Web-Projekte starten ab €999. Der Preis hängt vom Umfang, der Komplexität und dem gewünschten Technologie-Stack ab.",
+      "Our web projects start from €999. The price depends on scope, complexity and the technology stack you need."
+    ],
+    [
+      "Welche Technologien verwendet ihr?",
+      "Which technologies do you use?"
+    ],
+    [
+      "Wir entwickeln mit Webflow, Next.js, React und Custom HTML/CSS — je nach Anforderungen und Budget.",
+      "We build with Webflow, Next.js, React and custom HTML/CSS — depending on requirements and budget."
+    ],
+    [
+      "Individuelle Softwareentwicklung",
+      "Custom Software Development"
+    ],
+    [
+      "Softwareentwicklung Berlin",
+      "Software Development Berlin"
+    ],
+    [
+      "Individuelle Software, Webanwendungen, SaaS, Schnittstellen und KI-Automatisierung für Unternehmen in Berlin und Deutschland.",
+      "Custom software, web applications, SaaS, integrations and AI automation for businesses in Berlin and Germany."
+    ],
+    [
+      "Was kostet individuelle Softwareentwicklung in Berlin?",
+      "How much does custom software development cost in Berlin?"
+    ],
+    [
+      "Das hängt vom Umfang ab. Nach einem kostenlosen Erstgespräch erhalten Sie innerhalb von 48 Stunden ein Festpreisangebot pro Meilenstein – so kennen Sie die Gesamtkosten vor Projektstart.",
+      "It depends on scope. After a free discovery call we send a fixed-price quote per milestone within 48 hours, so you know the total before work starts."
+    ],
+    [
+      "Wie lange dauert die Entwicklung einer Webanwendung?",
+      "How long does it take to build a web application?"
+    ],
+    [
+      "Eine fokussierte erste Version (MVP) dauert in der Regel 6–12 Wochen. Alle zwei Wochen sehen Sie eine funktionierende Demo.",
+      "A focused first version (MVP) typically takes 6–12 weeks. You see a working demo every two weeks."
+    ],
+    [
+      "Wem gehört der Code?",
+      "Who owns the code?"
+    ],
+    [
+      "Ihnen. Nach Zahlung erhalten Sie den vollständigen Quellcode, Zugang zum Repository und die Dokumentation.",
+      "You do. After payment you receive the full source code, repository access and documentation."
+    ],
+    [
+      "Betreut ihr die Software nach dem Launch?",
+      "Do you maintain the software after launch?"
+    ],
+    [
+      "Ja. Jedes Projekt enthält 30 Tage Support, und wir bieten laufende Wartung mit Sicherheitsupdates und neuen Features an.",
+      "Yes. Every project includes 30 days of support, and we offer ongoing maintenance with security updates and new features."
+    ],
+    [
+      "App-Entwicklung",
+      "Mobile App Development"
+    ],
+    [
+      "App-Entwicklung Berlin",
+      "App Development Berlin"
+    ],
+    [
+      "iOS- und Android-App-Entwicklung aus einer Codebasis für Unternehmen in Berlin und Deutschland – vom Prototyp bis zum App-Store-Launch.",
+      "iOS and Android app development from one codebase for businesses in Berlin and Germany — from prototype to App Store launch."
+    ],
+    [
+      "Was kostet eine App-Entwicklung?",
+      "How much does app development cost?"
+    ],
+    [
+      "Das hängt von Funktionen und Schnittstellen ab. Nach einem kostenlosen Erstgespräch erhalten Sie innerhalb von 48 Stunden ein Festpreisangebot pro Meilenstein.",
+      "It depends on features and integrations. After a free discovery call we send a fixed-price quote per milestone within 48 hours."
+    ],
+    [
+      "Entwickelt ihr für iOS und Android?",
+      "Do you build for both iOS and Android?"
+    ],
+    [
+      "Ja. Wir nutzen eine gemeinsame Codebasis, sodass beide Apps gleichzeitig starten und synchron bleiben.",
+      "Yes. We use one shared codebase, so both apps launch together and stay in sync."
+    ],
+    [
+      "Wie lange dauert es, bis meine App im App Store ist?",
+      "How long until my app is in the App Store?"
+    ],
+    [
+      "Eine fokussierte erste Version dauert in der Regel 8–14 Wochen inklusive Store-Prüfung.",
+      "A focused first version usually takes 8–14 weeks including store review."
+    ],
+    [
+      "Könnt ihr die App auch vermarkten?",
+      "Can you also market the app?"
+    ],
+    [
+      "Ja. Unser Social-Media- und Performance-Marketing-Team übernimmt Launch-Kampagnen, Content und App-Install-Anzeigen.",
+      "Yes. Our social media and performance marketing team runs launch campaigns, content and app install ads."
+    ],
+    [
+      "Social-Media-Strategie, Content-Produktion, Community Management und Social Ads für Instagram, TikTok und LinkedIn für Unternehmen in Berlin und Deutschland.",
+      "Social media strategy, content production, community management and social ads for Instagram, TikTok and LinkedIn for businesses in Berlin and Germany."
+    ],
+    [
+      "Was kostet eine Social-Media-Agentur in Berlin?",
+      "How much does a social media agency in Berlin cost?"
+    ],
+    [
+      "Unsere Social-Media-Pakete starten bei €499 pro Monat. Der finale Preis hängt von der Anzahl der Kanäle, der Posting-Frequenz und der Anzeigenbetreuung ab.",
+      "Our social media packages start at €499 per month. The final price depends on the number of channels, posting frequency and ad management."
+    ],
+    [
+      "Welche Plattformen betreut ihr?",
+      "Which platforms do you manage?"
+    ],
+    [
+      "Instagram, TikTok, LinkedIn, Facebook und YouTube Shorts – je nachdem, wo Ihre Kunden sind.",
+      "Instagram, TikTok, LinkedIn, Facebook and YouTube Shorts — chosen based on where your customers are."
+    ],
+    [
+      "Produziert ihr den Content selbst?",
+      "Do you produce the content yourselves?"
+    ],
+    [
+      "Ja. Fotografie, Video, Schnitt und Motion Graphics produziert unser Inhouse-Team in Berlin.",
+      "Yes. Photography, video, editing and motion graphics are all produced by our in-house team in Berlin."
+    ],
+    [
+      "Wann sehen wir Ergebnisse?",
+      "When will we see results?"
+    ],
+    [
+      "Bezahlte Kampagnen können innerhalb weniger Wochen Anfragen bringen; organisches Wachstum baut sich meist über 3–6 Monate kontinuierlicher Arbeit auf.",
+      "Paid campaigns can bring enquiries within weeks; organic growth usually builds over 3–6 months of consistent posting."
+    ],
+    [
+      "Software- und Social-Media-Marketing-Agentur aus Berlin – Softwareentwicklung, Apps, Social Media Marketing, Branding und Content.",
+      "Software and social media marketing agency from Berlin – software development, apps, social media marketing, branding and content."
+    ],
+    [
+      "Software- und Social-Media-Marketing-Agentur aus Berlin: individuelle Software, Apps und Websites plus Social Media Marketing, Digital Marketing, Branding und Content-Produktion.",
+      "Software and social media marketing agency from Berlin: custom software, apps and websites plus social media marketing, digital marketing, branding and content production."
+    ],
+    [
+      "Haus of DADA | Software- & Social-Media-Marketing-Agentur Berlin",
+      "Haus of DADA | Software & Social Media Marketing Agency Berlin"
+    ],
+    [
+      "Software- und Marketingagentur in Berlin: individuelle Software, Apps und Websites plus Social Media Marketing, Branding und Content – aus einer Hand.",
+      "Software and marketing agency in Berlin: custom software, apps and websites plus social media marketing, branding and content — from one team."
+    ],
+    [
+      "Softwareentwicklung",
+      "Software Development"
+    ],
+    [
+      "Videoproduktion",
+      "Video Production"
+    ],
+    [
+      "KI-Sprachassistenten",
+      "AI Voice Assistants"
+    ],
+    [
+      "Software-Agentur, Freelancer oder Inhouse-Team? So entscheiden Sie 2026 richtig",
+      "Software Agency, Freelancer or In-House Team? How to Choose in 2026"
+    ],
+    [
+      "Software-Agentur, Freelancer oder eigenes Entwicklerteam? Vor- und Nachteile, die richtigen Fragen und eine klare Entscheidungshilfe für Startups und KMU in Deutschland.",
+      "Software agency, freelancer or your own developers? Pros and cons, the right questions to ask and a clear decision guide for startups and SMEs in Germany."
+    ],
+    [
+      "Agentur vs. Freelancer",
+      "Agency vs. Freelancer"
+    ],
+    [
+      "Ist eine Software-Agentur teurer als ein Freelancer?",
+      "Is a software agency more expensive than a freelancer?"
+    ],
+    [
+      "Pro Stunde meist ja. Für ein komplettes Produkt oft nicht: Eine Agentur deckt Design, Entwicklung, Tests und Projektmanagement in einem Team ab und vermeidet so Abstimmungslücken und Nacharbeit.",
+      "Per hour, usually yes. For a complete product, often not: an agency covers design, development, testing and project management in one team, which avoids coordination gaps and rework."
+    ],
+    [
+      "Wann sollte ein Startup eigene Entwickler einstellen?",
+      "When should a startup hire its own developers?"
+    ],
+    [
+      "Sobald das Produkt nachweislich gefragt ist und täglich weiterentwickelt werden muss. Vorher sind Agentur oder Freelancer meist schneller und risikoärmer.",
+      "Once the product has proven demand and needs continuous daily development. Before that, an agency or freelancers are usually faster and less risky."
+    ],
+    [
+      "Wem gehört der Code, wenn eine Agentur meine Software entwickelt?",
+      "Who owns the code when an agency builds my software?"
+    ],
+    [
+      "Das regelt der Vertrag. Achten Sie darauf, dass Ihnen nach Zahlung die vollen Rechte an Quellcode, Repository und Zugängen übertragen werden.",
+      "That depends on the contract. Make sure it transfers full rights to the source code, repository and accounts to you after payment."
+    ],
+    [
+      "Social Media Marketing für KMU: Der praktische Leitfaden 2026",
+      "Social Media Marketing for Small Businesses: A Practical 2026 Guide"
+    ],
+    [
+      "Social Media Marketing für kleine und mittlere Unternehmen: Ziele, Plattformwahl, Content-Plan, Produktion, Ads, Kennzahlen und Rechtliches in Deutschland – Schritt für Schritt.",
+      "Social media marketing for small and mid-sized businesses: goals, choosing platforms, content planning, production, ads, metrics and German legal basics – step by step."
+    ],
+    [
+      "Social-Media-Leitfaden für KMU",
+      "Social Media Guide for SMEs"
+    ],
+    [
+      "Wie oft sollte ein kleines Unternehmen in Social Media posten?",
+      "How often should a small business post on social media?"
+    ],
+    [
+      "Beständigkeit zählt mehr als Häufigkeit. Zwei bis vier gute Posts pro Woche auf ein bis zwei Plattformen sind für die meisten kleinen Unternehmen ein tragfähiger Start.",
+      "Consistency matters more than frequency. Two to four quality posts per week on one or two platforms is a sustainable start for most small businesses."
+    ],
+    [
+      "Welche Plattform ist für B2B-Unternehmen am besten?",
+      "Which platform is best for B2B companies?"
+    ],
+    [
+      "Meist LinkedIn, idealerweise kombiniert mit den persönlichen Profilen von Gründern und Teammitgliedern.",
+      "Usually LinkedIn, ideally combined with the personal profiles of founders and team members."
+    ],
+    [
+      "Brauchen geschäftliche Social-Media-Profile in Deutschland ein Impressum?",
+      "Do business social media profiles in Germany need an Impressum?"
+    ],
+    [
+      "Ja. Geschäftliche Profile müssen ein leicht erreichbares Impressum bereitstellen, zum Beispiel über einen Link zur Impressumsseite Ihrer Website im Profil.",
+      "Yes. Business profiles must provide an easily accessible imprint, for example a link to the Impressum page of your website in the profile."
+    ],
+    [
+      "Software-Agentur Berlin",
+      "Software agency Berlin"
+    ],
+    [
+      "Freelancer oder Agentur",
+      "Freelancer or agency"
+    ],
+    [
+      "Entwicklerteam aufbauen",
+      "Building a development team"
+    ],
+    [
+      "Social Media Marketing KMU",
+      "Social media marketing for SMEs"
+    ],
+    [
+      "Social Media Agentur Berlin",
+      "Social media agency Berlin"
+    ],
+    [
+      "Social Media Strategie",
+      "Social media strategy"
+    ],
+    [
+      "Instagram TikTok LinkedIn Unternehmen",
+      "Instagram TikTok LinkedIn for business"
+    ]
+  ]
+}

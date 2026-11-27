@@ -1,0 +1,202 @@
+{
+  "_comment": "Single source of truth for the company entity. scripts/build.js puts this node into the JSON-LD of every page that references {{SITE}}/#organization, so Google and AI assistants see one consistent description. German text; English comes from the pairs in seo.json. Set up as a service-area business: city-level address only, no street address or map coordinates are published, matching a Google Business Profile with a hidden address. Keep name, city and phone identical to the Google profile and directory listings.",
+  "@type": [
+    "Organization",
+    "LocalBusiness",
+    "ProfessionalService"
+  ],
+  "@id": "{{SITE}}/#organization",
+  "name": "Haus of DADA",
+  "legalName": "Haus of DADA GbR",
+  "alternateName": [
+    "Haus of DADA Berlin",
+    "DADA Studio"
+  ],
+  "url": "{{SITE}}/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "{{SITE}}/assets/images/Logo.png"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "{{SITE}}/assets/og-image-1200x630.jpg",
+    "width": 1200,
+    "height": 630
+  },
+  "description": "Software- und Social-Media-Marketing-Agentur aus Berlin: individuelle Software, Apps und Websites plus Social Media Marketing, Digital Marketing, Branding und Content-Produktion.",
+  "slogan": "Software. Marketing. Design.",
+  "foundingDate": "2022",
+  "founder": [
+    {
+      "@type": "Person",
+      "name": "Jessika Vogl",
+      "jobTitle": "Founder"
+    }
+  ],
+  "email": "vision@hausofdada.com",
+  "telephone": "+49 157 37510777",
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "email": "vision@hausofdada.com",
+      "url": "{{SITE}}/contact",
+      "availableLanguage": [
+        "German",
+        "English"
+      ],
+      "areaServed": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "telephone": "+49 157 37510777"
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Berlin"
+    },
+    {
+      "@type": "Country",
+      "name": "Deutschland"
+    },
+    {
+      "@type": "Country",
+      "name": "Österreich"
+    },
+    {
+      "@type": "Country",
+      "name": "Schweiz"
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ],
+  "priceRange": "€€",
+  "knowsAbout": [
+    "Softwareentwicklung",
+    "App-Entwicklung",
+    "Webentwicklung",
+    "Social-Media-Marketing",
+    "Digital Marketing",
+    "Performance Marketing",
+    "Branding",
+    "UI/UX Design",
+    "Motion Graphics",
+    "Videoproduktion",
+    "KI-Sprachassistenten"
+  ],
+  "knowsLanguage": [
+    "de",
+    "en"
+  ],
+  "sameAs": [
+    "https://www.instagram.com/hausofdada.de",
+    "https://www.linkedin.com/company/hausofdada"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Leistungen",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Softwareentwicklung Berlin",
+          "url": "{{SITE}}/services/software-development-berlin"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "App-Entwicklung Berlin",
+          "url": "{{SITE}}/services/app-development-berlin"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Social Media Marketing Berlin",
+          "url": "{{SITE}}/services/social-media-marketing-berlin"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Digital Marketing Berlin",
+          "url": "{{SITE}}/services/digital-marketing-berlin"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Webentwicklung Berlin",
+          "url": "{{SITE}}/services/web-development-berlin"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "UI/UX Design Berlin",
+          "url": "{{SITE}}/services/ui-ux-design-berlin"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Branding & Corporate Design Berlin",
+          "url": "{{SITE}}/services/branding-berlin"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Motion Graphics Berlin",
+          "url": "{{SITE}}/services/motion-graphics-berlin"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Commercial Production Berlin",
+          "url": "{{SITE}}/services/commercial-production-berlin"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "KI-Sprachassistent Berlin",
+          "url": "{{SITE}}/services/AI-assistant"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,535 @@
+/* ============================================================
+   DADA STUDIO - BASE STYLES
+   Reset + global typography + utility classes
+   ============================================================ */
+
+@import url('./fonts.css'); /* self-hosted Satoshi + Poppins (no third-party font requests) */
+@import url('./tokens.css');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--black);
+  color: var(--white);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--orange);
+  border-radius: var(--radius-pill);
+}
+
+/* ── Selection ── */
+::selection {
+  background: var(--orange);
+  color: var(--white);
+}
+
+/* ── Base elements ── */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-black);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--white);
+}
+
+p {
+  font-family: var(--font-body);
+  line-height: 1.75;
+  color: var(--grey-200);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--ease-fast);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--font-body);
+}
+
+/* ── Container ── */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--sp-8);
+}
+
+.container--wide {
+  max-width: var(--container-wide);
+}
+
+/* ── Section spacing ── */
+.section {
+  padding: var(--sp-20) 0;
+}
+
+.section--sm {
+  padding: var(--sp-12) 0;
+}
+
+.section--lg {
+  padding: var(--sp-24) 0;
+}
+
+.section--xs {
+  padding: var(--sp-8) 0;
+}
+
+/* ── Section label ── */
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--orange);
+  margin-bottom: var(--sp-4);
+}
+
+.section-label::before {
+  content: '';
+  display: block;
+  width: 18px;
+  height: 2px;
+  background: var(--orange);
+  border-radius: var(--radius-pill);
+  flex-shrink: 0;
+}
+
+/* ── Section heading ── */
+.section-heading {
+  font-size: var(--text-2xl);
+  color: var(--white);
+  margin-bottom: var(--sp-6);
+}
+
+.section-heading .accent {
+  color: var(--orange);
+}
+
+.section-sub {
+  font-size: var(--text-base);
+  color: var(--grey-300);
+  max-width: 580px;
+  line-height: 1.75;
+}
+
+/* ── Scroll reveal ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity var(--ease-slow), transform var(--ease-slow);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 {
+  transition-delay: 0.10s;
+}
+
+.reveal-delay-2 {
+  transition-delay: 0.20s;
+}
+
+.reveal-delay-3 {
+  transition-delay: 0.30s;
+}
+
+.reveal-delay-4 {
+  transition-delay: 0.40s;
+}
+
+.reveal-delay-5 {
+  transition-delay: 0.50s;
+}
+
+/* ── Utilities ── */
+.text-orange {
+  color: var(--orange);
+}
+
+.text-white {
+  color: var(--white);
+}
+
+.text-grey {
+  color: var(--grey-300);
+}
+
+.bg-black {
+  background: var(--black);
+}
+
+.bg-dark {
+  background: var(--grey-900);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+/* ── Divider ── */
+.divider {
+  border: none;
+  border-top: 1px solid var(--white-08);
+  margin: var(--sp-16) 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 var(--sp-6);
+  }
+
+  .section {
+    padding: var(--sp-12) 0;
+  }
+
+  .section--sm {
+    padding: var(--sp-8) 0;
+  }
+
+  .section--lg {
+    padding: var(--sp-16) 0;
+  }
+
+  .divider {
+    margin: var(--sp-10) 0;
+  }
+
+  .section__header {
+    margin-bottom: var(--sp-8);
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 var(--sp-5);
+  }
+
+  .section {
+    padding: var(--sp-10) 0;
+  }
+
+  .section--sm {
+    padding: var(--sp-6) 0;
+  }
+
+  .section--lg {
+    padding: var(--sp-12) 0;
+  }
+
+  .divider {
+    margin: var(--sp-8) 0;
+  }
+}
+
+/* ── Page Fade-In ── */
+body {
+  opacity: 1;
+  transition: opacity 0.4s ease;
+}
+
+body.page-loaded {
+  opacity: 1;
+}
+
+/* ── Custom Cursor ── */
+@media (pointer: fine) {
+
+  .cursor-dot,
+  .cursor-outline {
+    pointer-events: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    z-index: 9999;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    opacity: 0;
+  }
+
+  .cursor-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--orange);
+  }
+
+  .cursor-outline {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--orange-40);
+  }
+
+  body:hover .cursor-dot,
+  body:hover .cursor-outline {
+    opacity: 1;
+  }
+
+  /* Hover states */
+  .cursor-active .cursor-dot {
+    transform: translate(-50%, -50%) scale(1.5);
+    background-color: var(--white);
+  }
+}
+
+/* ── Preloader ── */
+.preloader {
+  position: fixed;
+  inset: 0;
+  background: #0a0a0a;
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  transition: transform 0.8s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.4s ease;
+  transform-origin: top center;
+  overflow: hidden;
+}
+
+/* Radial glow behind loader */
+.preloader::before {
+  content: '';
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(255, 66, 0, 0.12) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: preloaderGlow 2s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+/* Top wipe bar */
+.preloader::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--orange), transparent);
+  animation: preloaderBar 1.6s ease-in-out infinite;
+}
+
+.preloader.is-hidden {
+  transform: scaleY(0);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ── New preloader inner ── */
+.preloader__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* Logo mark */
+.preloader__mark {
+  position: relative;
+  width: 64px;
+  height: 64px;
+}
+
+.preloader__mark svg {
+  width: 100%;
+  height: 100%;
+}
+
+.preloader__ring {
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  border-top-color: var(--orange);
+  border-right-color: rgba(255,66,0,0.3);
+  animation: preloaderSpin 1s linear infinite;
+}
+
+.preloader__ring-2 {
+  position: absolute;
+  inset: -16px;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  border-bottom-color: rgba(255,66,0,0.2);
+  border-left-color: rgba(255,66,0,0.1);
+  animation: preloaderSpin 1.8s linear infinite reverse;
+}
+
+/* Wordmark */
+.preloader__wordmark {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  animation: preloaderFadeUp 0.6s ease both;
+}
+
+.preloader__wordmark em {
+  color: var(--orange);
+  font-style: normal;
+}
+
+/* Tagline */
+.preloader__tagline {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+  animation: preloaderFadeUp 0.6s 0.15s ease both;
+}
+
+/* Dots progress */
+.preloader__dots {
+  display: flex;
+  gap: 6px;
+  margin-top: 0.5rem;
+  animation: preloaderFadeUp 0.6s 0.25s ease both;
+}
+
+.preloader__dots span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(255,66,0,0.4);
+  animation: preloaderDot 1.2s ease-in-out infinite;
+}
+.preloader__dots span:nth-child(2) { animation-delay: 0.2s; }
+.preloader__dots span:nth-child(3) { animation-delay: 0.4s; }
+
+/* ── Keyframes ── */
+@keyframes preloaderSpin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes preloaderGlow {
+  from { transform: scale(0.8); opacity: 0.6; }
+  to   { transform: scale(1.2); opacity: 1; }
+}
+
+@keyframes preloaderBar {
+  0%   { transform: translateX(-100%); opacity: 0; }
+  30%  { opacity: 1; }
+  70%  { opacity: 1; }
+  100% { transform: translateX(100%); opacity: 0; }
+}
+
+@keyframes preloaderFadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes preloaderDot {
+  0%, 100% { background: rgba(255,66,0,0.25); transform: scale(1); }
+  50%       { background: var(--orange); transform: scale(1.5); }
+}
+
+/* ── Page transition wipe (between-page nav) ── */
+.page-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #0a0a0a;
+  transform: scaleY(0);
+  transform-origin: bottom center;
+  pointer-events: none;
+}
+.page-transition.wipe-in {
+  animation: pageWipeIn 0.4s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+}
+.page-transition.wipe-out {
+  animation: pageWipeOut 0.5s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+  transform-origin: top center;
+}
+
+@keyframes pageWipeIn {
+  from { transform: scaleY(0); transform-origin: bottom center; }
+  to   { transform: scaleY(1); transform-origin: bottom center; }
+}
+@keyframes pageWipeOut {
+  from { transform: scaleY(1); transform-origin: top center; }
+  to   { transform: scaleY(0); transform-origin: top center; }
+}
+
+/* Keep old logo class for fallback */
+.preloader__logo {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  font-weight: var(--weight-black);
+  color: var(--white);
+  display: none; /* replaced by new inner */
+}
+
+@keyframes logoPulse {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+}

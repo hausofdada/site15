@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Configurator | Haus of DADA Berlin</title>
+    <meta name="description"
+        content="Interactive 3D Configurator by Haus of DADA. Customize, rotate, and visualize your products in real-time 3D.">
+    <meta name="author" content="Haus of DADA">
+
+    <!-- SEO & Social -->
+    <link rel="canonical" href="https://hausofdada.com/configurator">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hausofdada.com/configurator">
+    <meta property="og:title" content="3D Configurator | Haus of DADA Berlin">
+    <meta property="og:description" content="Interactive 3D Configurator by Haus of DADA. Customize, rotate, and visualize your products in real-time 3D.">
+    <meta property="og:image" content="https://hausofdada.com/assets/og-image-1200x630.jpg">
+    <meta property="og:site_name" content="Haus of DADA">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Performance: Preconnect & Preload -->
+    <link rel="preload" href="/assets/fonts/satoshi-900.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/css/base.css" as="style">
+    <link rel="preload" href="assets/images/Logo.png" as="image">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon.svg">
+    <link rel="shortcut icon" href="assets/favicon.svg">
+    <meta name="theme-color" content="#FF4200">
+</head>
+
+<body class="nav-overlay bg-black">
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announce-bar" id="announce-bar">
+        <div class="announce-bar__inner">
+            <span class="announce-bar__dot"></span>
+            <span class="announce-bar__text"><span data-i18n="announce">Now accepting projects for Q4 2026 -</span> <a
+                    href="/contact"><span data-i18n="announce_link">Book a free discovery call</span> →</a></span>
+        </div>
+        <button class="announce-bar__close" id="announce-close" aria-label="Dismiss">✕</button>
+    </div>
+
+    <!-- 01. NAVBAR -->
+    <nav class="nav" id="nav">
+        <div class="container nav__inner">
+            <a href="/" class="nav__logo">
+                <img src="assets/images/Logo.png" alt="Haus of DADA logo"
+                    style="height:60px; width:auto; object-fit:contain;">
+            </a>
+
+            <div class="nav__links">
+                <a href="/" class="nav__link" data-i18n="nav_home">Home</a>
+                <a href="/about" class="nav__link" data-i18n="nav_about">About</a>
+
+                <!-- Services mega-menu -->
+                <div class="nav__item">
+                    <button class="nav__item-trigger" aria-haspopup="true" aria-expanded="false">
+                        <span data-i18n="nav_services">Services</span>
+                        <svg class="nav__item-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="mega-menu" role="menu">
+                        <div class="mega-menu__grid">
+                      <a href="/services/software-development-berlin" class="mega-card" role="menuitem"><div class="mega-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg></div><div class="mega-card__content"><div class="mega-card__title" data-i18n="nav_sw_title">Software Development</div><div class="mega-card__desc" data-i18n="nav_sw_desc" data-i18n-html="true">Web apps, SaaS, integrations &amp; AI automation</div><div class="mega-card__price" data-i18n="nav_sw_price" data-i18n-html="true">Fixed-price quote</div></div></a>
+                      <a href="/services/app-development-berlin" class="mega-card" role="menuitem"><div class="mega-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg></div><div class="mega-card__content"><div class="mega-card__title" data-i18n="nav_app_title">App Development</div><div class="mega-card__desc" data-i18n="nav_app_desc" data-i18n-html="true">iOS &amp; Android apps from one codebase</div><div class="mega-card__price" data-i18n="nav_app_price" data-i18n-html="true">Fixed-price quote</div></div></a>
+                      <a href="/services/social-media-marketing-berlin" class="mega-card" role="menuitem"><div class="mega-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/></svg></div><div class="mega-card__content"><div class="mega-card__title" data-i18n="nav_smm_title">Social Media Marketing</div><div class="mega-card__desc" data-i18n="nav_smm_desc" data-i18n-html="true">Content, community &amp; ads for Instagram, TikTok, LinkedIn</div><div class="mega-card__price" data-i18n="nav_smm_price" data-i18n-html="true">From &euro;499/mo</div></div></a>
+                            <a href="/services/branding-berlin" class="mega-card" role="menuitem">
+                                <div class="mega-card__icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                                        <path d="M2 17l10 5 10-5" />
+                                        <path d="M2 12l10 5 10-5" />
+                                    </svg>
+                                </div>
+                                <div class="mega-card__content">
+                                    <div class="mega-card__title" data-i18n="t_e7e548642f">Branding & Identity</div>
+                                    <div class="mega-card__desc" data-i18n="t_87488bf350">Logo, brand system, visual identity & guidelines</div>
+                                    <div class="mega-card__price" data-i18n="t_a9dd22481e">From €999</div>
+                                </div>
+                            </a>
+                            <a href="/services/ui-ux-design-berlin" class="mega-card" role="menuitem">
+                                <div class="mega-card__icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                                        <path d="M3 9h18" />
+                                        <path d="M9 21V9" />
+                                    </svg>
+                                </div>
+                                <div class="mega-card__content">
+                                    <div class="mega-card__title" data-i18n="t_70e7938862">UI/UX & Product Design</div>
+                                    <div class="mega-card__desc" data-i18n="t_21c92f58d9">Wireframes, prototypes, user-tested interfaces</div>
+                                    <div class="mega-card__price" data-i18n="t_d9dccf82e6">From €499</div>
+                                </div>
+                            </a>
+                            <a href="/services/web-development-berlin" class="mega-card" role="menuitem">
+                                <div class="mega-card__icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="16 18 22 12 16 6" />
+                                        <polyline points="8 6 2 12 8 18" />
+                                    </svg>
+                                </div>
+                                <div class="mega-card__content">
+                                    <div class="mega-card__title" data-i18n="t_d852eaa791">Web Design & Dev</div>
+                                    <div class="mega-card__desc" data-i18n="t_ffc19b6b4b">Pixel-perfect, fast & SEO-ready websites</div>
+                                    <div class="mega-card__price" data-i18n="t_a9dd22481e">From €999</div>
+                                </div>
+                            </a>
+                            <a href="/services/motion-graphics-berlin" class="mega-card" role="menuitem">
+                                <div class="mega-card__icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="23 7 16 12 23 17 23 7" />
+                                        <rect x="1" y="5" width="15" height="14" rx="2" />
+                                    </svg>
+                                </div>
+                                <div class="mega-card__content">
+                                    <div class="mega-card__title" data-i18n="t_06cf2ab056">Motion Graphics</div>
+                                    <div class="mega-card__desc" data-i18n="t_02d04cd5a4">Brand animations, reels & explainer videos</div>
+                                    <div class="mega-card__price" data-i18n="t_e7f7a0ca10">From €499/reel</div>
+                                </div>
+                            </a>
+                            <a href="/services/commercial-production-berlin" class="mega-card" role="menuitem">
+                                <div class="mega-card__icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10" />
+                                        <circle cx="12" cy="12" r="3" />
+                                    </svg>
+                                </div>
+                                <div class="mega-card__content">
+                                    <div class="mega-card__title" data-i18n="t_51a7fb4d3d">Commercial Production</div>
+                                    <div class="mega-card__desc" data-i18n="t_be19e2a2b5">In-house shoots, photography & brand films</div>
+                                    <div class="mega-card__price" data-i18n="t_c33ebea187">From €999/day</div>
+                                </div>
+                            </a>
+                            <a href="/services/digital-marketing-berlin" class="mega-card" role="menuitem">
+                                <div class="mega-card__icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                                    </svg>
+                                </div>
+                                <div class="mega-card__content">
+                                    <div class="mega-card__title" data-i18n="t_135526e5da">Digital Marketing</div>
+                                    <div class="mega-card__desc" data-i18n="t_137e57b86e">SEO, paid ads, social strategy & analytics</div>
+                                    <div class="mega-card__price" data-i18n="t_c52cb1b3c0">From €499/mo</div>
+                                </div>
+                            </a>
+                            <a href="/services/AI-assistant" class="mega-card" role="menuitem">
+                                <div class="mega-card__icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path>
+                                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                                        <line x1="12" y1="19" x2="12" y2="23"></line>
+                                        <line x1="8" y1="23" x2="16" y2="23"></line>
+                                    </svg>
+                                </div>
+                                <div class="mega-card__content">
+                                    <div class="mega-card__title" data-i18n="svc7_title">AI Calling Agent</div>
+                                    <div class="mega-card__desc" data-i18n="svc7_desc">An intelligent voice assistant
+                                        that speaks on your behalf</div>
+                                    <div class="mega-card__price" data-i18n="t_bfd7cdc820">From €1504</div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="mega-menu__footer" data-i18n="t_2542a8220b" data-i18n-html="true">
+                            <span class="mega-menu__footer-text">⚡ Fast delivery · Free discovery call</span>
+                            <a href="/services" class="mega-menu__footer-cta">View all services →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="/projects" class="nav__link" data-i18n="nav_projects">Projects</a>
+                <a href="/blog" class="nav__link" data-i18n="nav_blog">Blog</a>
+                <a href="/contact" class="nav__link" data-i18n="nav_contact">Contact</a>
+                <a href="/configurator" class="nav__link active" aria-current="page" data-i18n="nav_configurator">3D Configurator</a>
+            </div>
+
+            <a href="/contact" class="btn btn--primary nav__cta"><span data-i18n="nav_cta">Let's Talk</span></a>
+
+            <div class="nav__lang" id="nav-lang" role="group" aria-label="Language selector">
+                <button class="nav__lang-btn active" data-lang="de" aria-pressed="true" title="Deutsch">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+                        <path fill="#ffce00" d="M0 320h640v160H0z" />
+                        <path d="M0 0h640v160H0z" />
+                        <path fill="#d00" d="M0 160h640v160H0z" />
+                    </svg>
+                </button>
+                <button class="nav__lang-btn" data-lang="en" aria-pressed="false" title="English">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+                        <path fill="#012169" d="M0 0h640v480H0z" />
+                        <path fill="#FFF"
+                            d="m75 0 244 181L562 0h78v62L400 241l240 178v61h-76L320 301 78 480H0v-60l239-178L0 64V0h75z" />
+                        <path fill="#C8102E"
+                            d="m424 281 216 159v40L369 281h55zM640 0v3L391 191l2-44L590 0h50zM0 0l239 176h-60L0 31V0zM0 480v-4l249-184-2 45L48 480H0z" />
+                        <path fill="#FFF" d="M241 0v480h160V0H241zM0 160v160h640V160H0z" />
+                        <path fill="#C8102E" d="M281 0v480h80V0h-80zM0 200v80h640v-80H0z" />
+                    </svg>
+                </button>
+                <button class="nav__lang-btn" data-lang="fr" aria-pressed="false" title="Français">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+                        <path fill="#fff" d="M0 0h640v480H0z" />
+                        <path fill="#00267f" d="M0 0h213.3v480H0z" />
+                        <path fill="#f31830" d="M426.7 0H640v480H426.7z" />
+                    </svg>
+                </button>
+            </div>
+
+            <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"
+                aria-controls="mobile-menu" type="button">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="nav__progress" id="nav-progress"></div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="nav__mobile" id="mobile-menu" aria-hidden="true">
+        <div class="nav__mobile-bg"></div>
+        <div class="nav__lang nav__lang--mobile" role="group" aria-label="Language selector">
+            <button class="nav__lang-btn active" data-lang="de" aria-pressed="true" title="Deutsch">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+                    <path fill="#ffce00" d="M0 320h640v160H0z" />
+                    <path d="M0 0h640v160H0z" />
+                    <path fill="#d00" d="M0 160h640v160H0z" />
+                </svg>
+            </button>
+            <button class="nav__lang-btn" data-lang="en" aria-pressed="false" title="English">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+                    <path fill="#012169" d="M0 0h640v480H0z" />
+                    <path fill="#FFF"
+                        d="m75 0 244 181L562 0h78v62L400 241l240 178v61h-76L320 301 78 480H0v-60l239-178L0 64V0h75z" />
+                    <path fill="#C8102E"
+                        d="m424 281 216 159v40L369 281h55zM640 0v3L391 191l2-44L590 0h50zM0 0l239 176h-60L0 31V0zM0 480v-4l249-184-2 45L48 480H0z" />
+                    <path fill="#FFF" d="M241 0v480h160V0H241zM0 160v160h640V160H0z" />
+                    <path fill="#C8102E" d="M281 0v480h80V0h-80zM0 200v80h640v-80H0z" />
+                </svg>
+            </button>
+            <button class="nav__lang-btn" data-lang="fr" aria-pressed="false" title="Français">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+                    <path fill="#fff" d="M0 0h640v480H0z" />
+                    <path fill="#00267f" d="M0 0h213.3v480H0z" />
+                    <path fill="#f31830" d="M426.7 0H640v480H426.7z" />
+                </svg>
+            </button>
+        </div>
+        <nav class="nav__mobile-links">
+            <a href="/" class="nav__mobile-link" style="--i:0" data-i18n="nav_home">Home</a>
+            <a href="/about" class="nav__mobile-link" style="--i:1" data-i18n="nav_about">About</a>
+            <a href="/services" class="nav__mobile-link" style="--i:2" data-i18n="nav_services">Services</a>
+            <a href="/projects" class="nav__mobile-link" style="--i:3" data-i18n="nav_projects">Projects</a>
+            <a href="/blog" class="nav__mobile-link" style="--i:4" data-i18n="nav_blog">Blog</a>
+            <a href="/contact" class="nav__mobile-link" style="--i:5" data-i18n="nav_contact">Contact</a>
+            <a href="/configurator" class="nav__mobile-link active-mobile" style="--i:6" data-i18n="nav_configurator">3D Configurator</a>
+        </nav>
+    </div>
+
+    <!-- 02. MAIN 3D CONFIGURATOR GALLERY SECTION -->
+    <main class="section configurator-section" style="padding-top: calc(var(--nav-h, 96px) + var(--sp-12));">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section__header section__header--split">
+                <div>
+                    <span class="section-label" data-i18n="t_9b2e981e89">Interactive Studio</span>
+                    <h1 class="section-heading" data-i18n="t_b03973f343" data-i18n-html="true">Real-Time <span class="accent">3D Configurators</span></h1>
+                    <p class="section-sub" data-i18n="t_48a7d2f23a">Interact, customize finishes, and explore our 3D product experiences. Click Fullscreen on any model for the full studio view.</p>
+                </div>
+                <a href="/contact" class="btn btn--primary" data-i18n="t_752c1d95dd" data-i18n-html="true">
+                    <span>Request Custom 3D Build</span>
+                    <span class="btn__arrow">→</span>
+                </a>
+            </div>
+
+            <!-- 2-Column Configurator Gallery Grid -->
+            <div class="configurator-gallery">
+
+                <!-- CONFIGURATOR CARD 1 (Row 1, Left) -->
+                <div class="configurator-window">
+                    <div class="configurator-window__bar">
+                        <div class="configurator-window__left">
+                            <div class="configurator-window__dots">
+                                <span class="configurator-window__dot configurator-window__dot--accent"></span>
+                                <span class="configurator-window__dot"></span>
+                                <span class="configurator-window__dot"></span>
+                            </div>
+                            <div class="configurator-window__title" data-i18n="t_6e6ddac7b6">01 · Trolley Configurator</div>
+                        </div>
+                        <button class="configurator-window__fullscreen-btn" type="button" aria-label="Toggle Fullscreen">
+                            <svg class="fs-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+                            </svg>
+                            <span class="fs-text" data-i18n="t_bb08d10b00">Fullscreen</span>
+                        </button>
+                    </div>
+                    <div class="configurator-window__viewport">
+                        <iframe 
+                            src="https://ab.aaryasinghthakur7.workers.dev/e/b27557fb6ce6/" 
+                            class="configurator-iframe"
+                            title="Trolley 3D Configurator"
+                            allow="fullscreen; autoplay; xr-spatial-tracking; gyroscope; accelerometer; pointer-lock"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- CONFIGURATOR CARD 2 (Row 1, Right) -->
+                <div class="configurator-window">
+                    <div class="configurator-window__bar">
+                        <div class="configurator-window__left">
+                            <div class="configurator-window__dots">
+                                <span class="configurator-window__dot configurator-window__dot--accent"></span>
+                                <span class="configurator-window__dot"></span>
+                                <span class="configurator-window__dot"></span>
+                            </div>
+                            <div class="configurator-window__title" data-i18n="t_f53cfbafa2">02 · Footwear Configurator</div>
+                        </div>
+                        <button class="configurator-window__fullscreen-btn" type="button" aria-label="Toggle Fullscreen">
+                            <svg class="fs-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+                            </svg>
+                            <span class="fs-text" data-i18n="t_bb08d10b00">Fullscreen</span>
+                        </button>
+                    </div>
+                    <div class="configurator-window__viewport">
+                        <!-- Replace src with your 2nd Configurator Link -->
+                        <iframe 
+                            src="https://ab.aaryasinghthakur7.workers.dev/e/05b008e2c778/" 
+                            class="configurator-iframe"
+                            title="Footwear 3D Configurator"
+                            allow="fullscreen; autoplay; xr-spatial-tracking; gyroscope; accelerometer; pointer-lock"
+                            allowfullscreen
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- CONFIGURATOR CARD 3 (Row 2, Left — directly below the 1st) -->
+                <div class="configurator-window">
+                    <div class="configurator-window__bar">
+                        <div class="configurator-window__left">
+                            <div class="configurator-window__dots">
+                                <span class="configurator-window__dot configurator-window__dot--accent"></span>
+                                <span class="configurator-window__dot"></span>
+                                <span class="configurator-window__dot"></span>
+                            </div>
+                            <div class="configurator-window__title" data-i18n="t_74c26d879b">03 · Custom Product Studio</div>
+                        </div>
+                        <button class="configurator-window__fullscreen-btn" type="button" aria-label="Toggle Fullscreen">
+                            <svg class="fs-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+                            </svg>
+                            <span class="fs-text" data-i18n="t_bb08d10b00">Fullscreen</span>
+                        </button>
+                    </div>
+                    <div class="configurator-window__viewport">
+                        <!-- Replace src with your 3rd Configurator Link -->
+                        <iframe 
+                            src="https://ab.aaryasinghthakur7.workers.dev/e/113f40cdb5bf/" 
+                            class="configurator-iframe"
+                            title="Drawer & Helmet 3D Configurator"
+                            allow="fullscreen; autoplay; xr-spatial-tracking; gyroscope; accelerometer; pointer-lock"
+                            allowfullscreen
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div><!-- /.configurator-gallery -->
+
+        </div>
+    </main>
+        
+    
+
+    <!-- 03. FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="footer__glow"></div>
+        <div class="container">
+            <div class="footer__bottom">
+                <p class="footer__copy" data-i18n="footer_copy">&copy; 2026 <span>Haus of DADA</span> · All rights reserved.</p>
+                <div class="footer__legal">
+                    <a href="/privacy" data-i18n="legal_privacy_title">Privacy & Cookie Policy</a>
+                    <a href="/terms" data-i18n="legal_terms_title">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/cookies.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+
+    <!-- Navbar Glass & Fullscreen Toggle Logic -->
+   <!-- Navbar Glass & Multi-Window Fullscreen / Close Toggle Logic -->
+    <script>
+        (function () {
+            const nav = document.getElementById('nav');
+            if (nav) {
+                const SCROLL_THRESHOLD = 10;
+                function updateNav() {
+                    nav.classList.toggle('nav--glass', window.scrollY > SCROLL_THRESHOLD);
+                }
+                function syncNavHeight() {
+                    document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+                }
+                window.addEventListener('scroll', () => requestAnimationFrame(updateNav), { passive: true });
+                window.addEventListener('resize', syncNavHeight);
+                window.addEventListener('load', syncNavHeight);
+                syncNavHeight();
+                updateNav();
+            }
+
+            const EXPAND_SVG = '<path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>';
+            const CLOSE_SVG = '<line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line>';
+
+            // Attach click listener to every configurator window's button
+            document.querySelectorAll('.configurator-window').forEach(win => {
+                const btn = win.querySelector('.configurator-window__fullscreen-btn');
+                if (!btn) return;
+
+                btn.addEventListener('click', () => {
+                    if (document.fullscreenElement !== win) {
+                        win.requestFullscreen().catch(err => console.error(err));
+                    } else {
+                        document.exitFullscreen();
+                    }
+                });
+            });
+
+            // Automatically swap button text & icon between "Fullscreen" and "Close"
+            document.addEventListener('fullscreenchange', () => {
+                document.querySelectorAll('.configurator-window').forEach(win => {
+                    const btn = win.querySelector('.configurator-window__fullscreen-btn');
+                    const textEl = btn?.querySelector('.fs-text');
+                    const iconEl = btn?.querySelector('.fs-icon');
+                    if (!btn || !textEl || !iconEl) return;
+
+                    if (document.fullscreenElement === win) {
+                        textEl.textContent = 'Close';
+                        iconEl.innerHTML = CLOSE_SVG;
+                        btn.classList.add('is-fullscreen');
+                    } else {
+                        textEl.textContent = 'Fullscreen';
+                        iconEl.innerHTML = EXPAND_SVG;
+                        btn.classList.remove('is-fullscreen');
+                    }
+                });
+            });
+        })();
+    </script>
+
+    <!-- Chatbot Widget -->
+    <link rel="stylesheet" href="https://hausofdada-chatbot.vercel.app/chatbot/chatbot.css">
+    <script type="module" src="https://hausofdada-chatbot.vercel.app/chatbot/chatbot.js"></script>
+</body>
+
+</html>
