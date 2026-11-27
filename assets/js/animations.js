@@ -144,33 +144,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ── 5. PRELOADER + PAGE TRANSITIONS ── */
   (function () {
-    const preloader   = document.getElementById('preloader');
-    const pageTrans   = document.getElementById('page-transition');
-    const VISITED_KEY = 'dada_visited';
+    const pageTrans = document.getElementById('page-transition');
 
-    // ── Dismiss preloader ──────────────────────────────────────────────────
-    function dismissPreloader(delay) {
-      if (!preloader) return;
-      setTimeout(() => {
-        preloader.classList.add('is-hidden');
-        document.body.classList.add('page-loaded');
-      }, delay);
-    }
-
-    // First visit: show full animated preloader for 1.6 s then wipe away
-    // Repeat visits: hide instantly (or skip if sessionStorage says so)
-    const isFirstVisit = !sessionStorage.getItem(VISITED_KEY);
-
-    if (isFirstVisit) {
-      sessionStorage.setItem(VISITED_KEY, '1');
-      window.addEventListener('load', () => dismissPreloader(1600));
-    } else {
-      // Hide immediately on DOMContentLoaded so there's zero wait
-      if (preloader) {
-        preloader.style.display = 'none';
-        document.body.classList.add('page-loaded');
-      }
-    }
+    // The intro screen (#preloader) is handled by assets/js/intro.js, which also
+    // adds "page-loaded". Pages without an intro get it right away.
+    if (!document.getElementById('preloader')) document.body.classList.add('page-loaded');
 
     // ── Page-wipe between-page navigation ──────────────────────────────────
     if (!pageTrans) return;

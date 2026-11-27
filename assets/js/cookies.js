@@ -27,12 +27,14 @@
 
   function getLang() {
     var l = (document.documentElement.lang || 'de').slice(0, 2).toLowerCase();
-    return l === 'en' ? 'en' : 'de';
+    return l === 'en' || l === 'fr' ? l : 'de';
   }
 
-  // Legal pages exist per language: /privacy (German) and /en/privacy (English)
+  // Legal pages exist per URL language: /privacy (German) and /en/privacy (English).
+  // French is shown in place on top of whichever page the visitor is on.
   function legalHref(p) {
-    return getLang() === 'en' ? '/en' + p : p;
+    var base = (document.documentElement.getAttribute('data-page-lang') || getLang()).slice(0, 2);
+    return base === 'en' ? '/en' + p : p;
   }
 
   function t(key) {
@@ -193,9 +195,9 @@
           '<h2 id="cookie-banner-title" data-i18n="cookie_title">Ihre Einwilligung</h2>' +
           '<p id="cookie-banner-text" data-i18n="cookie_text">Wir speichern nur das Nötigste, bis Sie zustimmen. Analyse-Daten setzen wir ausschließlich nach Ihrer Einwilligung ein.</p>' +
           '<p class="cookie-banner__links">' +
-            '<a href="' + legalHref('/privacy') + '">' + t('legal_privacy_link') + '</a>' +
-            '<a href="' + legalHref('/terms') + '">' + t('legal_terms_link') + '</a>' +
-            '<a href="' + legalHref('/impressum') + '">' + t('legal_impressum_link') + '</a>' +
+            '<a href="' + legalHref('/privacy') + '" data-i18n="legal_privacy_link">' + t('legal_privacy_link') + '</a>' +
+            '<a href="' + legalHref('/terms') + '" data-i18n="legal_terms_link">' + t('legal_terms_link') + '</a>' +
+            '<a href="' + legalHref('/impressum') + '" data-i18n="legal_impressum_link">' + t('legal_impressum_link') + '</a>' +
           '</p>' +
         '</div>' +
         '<div class="cookie-banner__actions">' +
@@ -309,14 +311,13 @@
       if (window.location.hash === '#cookies') buildBanner(true);
     }
 
-    document.querySelectorAll('.nav__lang-btn').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        setTimeout(function () {
-          var banner = document.getElementById('dada-cookie-banner');
-          if (banner) applyI18n(banner);
-          enhanceFooter();
-        }, 0);
-      });
+    // French is applied in place (assets/js/i18n.js): re-translate banner, footer and button
+    document.addEventListener('dada:langchange', function () {
+      var banner = document.getElementById('dada-cookie-banner');
+      if (banner) applyI18n(banner);
+      enhanceFooter();
+      var trigger = document.getElementById('cookie-trigger');
+      if (trigger) trigger.setAttribute('aria-label', t('cookie_settings_aria'));
     });
   }
 

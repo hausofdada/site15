@@ -127,6 +127,51 @@ function setMetaContent(doc, selectorFn, value) {
   H.find(doc, selectorFn).forEach((el) => H.setAttr(el, 'content', value));
 }
 
+// ---------- intro screen ----------
+const INTRO_HTML =
+  '\n      <div class="intro__fallback"></div>' +
+  '\n      <canvas class="intro__canvas"></canvas>' +
+  '\n      <div class="intro__veil"></div>' +
+  '\n      <div class="intro__grain"></div>' +
+  '\n      <div class="intro__content">' +
+  '\n        <div class="intro__wordmark"><span class="intro__haus">HAUS</span><span class="intro__of">of</span><span class="intro__dada">DADA</span></div>' +
+  '\n        <div class="intro__tagline" data-i18n="intro_tagline">Software · Marketing · Design</div>' +
+  '\n        <div class="intro__progress"><span></span></div>' +
+  '\n      </div>' +
+  '\n      <div class="intro__wave"></div>\n    ';
+
+// ---------- cache busting: /assets/x.js -> /assets/x.js?v=<content hash> ----------
+const crypto = require('crypto');
+const versionCache = new Map();
+function versioned(url) {
+  if (versionCache.has(url)) return versionCache.get(url);
+  const file = path.join(DIST, url.split('?')[0]);
+  let out = url;
+  if (fs.existsSync(file)) out = url + '?v=' + crypto.createHash('md5').update(fs.readFileSync(file)).digest('hex').slice(0, 8);
+  versionCache.set(url, out);
+  return out;
+}
+
+// ---------- language switcher ----------
+let flagSeq = 0;
+function langSwitcherHtml(p, lang) {
+  const n = ++flagSeq;
+  const flags = {
+    en: '<svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="uk-s' + n + '"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="uk-t' + n + '"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uk-s' + n + ')"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#uk-t' + n + ')" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg>',
+    de: '<svg viewBox="0 0 5 3" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="5" height="1" fill="#000"/><rect y="1" width="5" height="1" fill="#DD0000"/><rect y="2" width="5" height="1" fill="#FFCE00"/></svg>',
+    fr: '<svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1" height="2" fill="#002654"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE1126"/></svg>'
+  };
+  const titles = { en: 'English', de: 'Deutsch', fr: 'Français' };
+  const btn = (code) => {
+    const active = code === lang;
+    const href = code === 'fr' ? '' : ' data-href="' + localPath(p, code) + '"';
+    return '<button type="button" role="radio" class="nav__lang-btn' + (active ? ' active' : '') + '" data-lang="' + code + '"' + href +
+      ' aria-checked="' + active + '" aria-pressed="' + active + '" title="' + titles[code] + '"><span class="nav__lang-flag">' + flags[code] +
+      '</span><span class="nav__lang-code">' + code.toUpperCase() + '</span></button>';
+  };
+  return '<span class="nav__lang-pill" aria-hidden="true"></span>' + ['en', 'de', 'fr'].map(btn).join('');
+}
+
 // ---------- page build ----------
 const warnings = [];
 const sitemapEntries = [];
@@ -152,22 +197,17 @@ function buildPage(file, lang) {
         H.setInner(el, escText(String(val).replace(/<[^>]+>/g, '')));
       } else if (RAW_KEYS.has(key) || H.getAttr(el, 'data-i18n-html') !== undefined) {
         H.setInner(el, val);
+        // keep the marker so the in-page French switch (assets/js/i18n.js) knows this is HTML
+        if (H.getAttr(el, 'data-i18n-html') === undefined) H.setAttr(el, 'data-i18n-html', 'true');
       } else {
         H.setInner(el, escText(val));
       }
-      H.removeAttr(el, 'data-i18n');
-      H.removeAttr(el, 'data-i18n-html');
+      // data-i18n stays on the element: the French option translates the page in place
     }
     const ph = H.getAttr(el, 'data-i18n-placeholder');
-    if (ph !== undefined) {
-      if (dict[ph] !== undefined) H.setAttr(el, 'placeholder', dict[ph]);
-      H.removeAttr(el, 'data-i18n-placeholder');
-    }
+    if (ph !== undefined && dict[ph] !== undefined) H.setAttr(el, 'placeholder', dict[ph]);
     const aria = H.getAttr(el, 'data-i18n-aria');
-    if (aria !== undefined) {
-      if (dict[aria] !== undefined) H.setAttr(el, 'aria-label', dict[aria]);
-      H.removeAttr(el, 'data-i18n-aria');
-    }
+    if (aria !== undefined && dict[aria] !== undefined) H.setAttr(el, 'aria-label', dict[aria]);
     if (ATTRS[lang] && el.name !== 'title' && el.name !== 'link') {
       for (const a of TRANSLATED_ATTRS) {
         const v = H.getAttr(el, a);
@@ -179,7 +219,10 @@ function buildPage(file, lang) {
 
   // <html lang>
   const htmlEl = H.find(doc, (e) => e.name === 'html')[0];
-  if (htmlEl) H.setAttr(htmlEl, 'lang', lang);
+  if (htmlEl) {
+    H.setAttr(htmlEl, 'lang', lang);
+    H.setAttr(htmlEl, 'data-page-lang', lang); // the URL's language; "lang" may become "fr" in the browser
+  }
 
   // Titles/descriptions for pages without i18n keys in the head
   const meta = SEO.meta && SEO.meta[p] && SEO.meta[p][lang];
@@ -230,16 +273,21 @@ function buildPage(file, lang) {
     H.setInner(el, '\n' + json + '\n' + indent.slice(0, Math.max(0, indent.length - 2)));
   });
 
-  // Language switcher: keep DE/EN, link each to its real URL; drop FR (no French pages)
-  H.find(doc, (e) => H.getAttr(e, 'data-lang') !== undefined && /nav__lang-btn/.test(H.getAttr(e, 'class') || '')).forEach((btn) => {
-    const target = H.getAttr(btn, 'data-lang');
-    if (!LANGS.includes(target)) { btn.parent.children = btn.parent.children.filter((c) => c !== btn); return; }
-    const active = target === lang;
-    const cls = (H.getAttr(btn, 'class') || '').replace(/\s*\bactive\b/g, '').trim();
-    H.setAttr(btn, 'class', active ? cls + ' active' : cls);
-    H.setAttr(btn, 'aria-pressed', active ? 'true' : 'false');
-    H.setAttr(btn, 'data-href', localPath(p, target));
+  // Language switcher: EN / DE link to their real URLs, FR translates the current page in place
+  H.find(doc, (e) => /(^|\s)nav__lang(\s|$)/.test(H.getAttr(e, 'class') || '')).forEach((box) => {
+    H.setInner(box, langSwitcherHtml(p, lang));
+    H.setAttr(box, 'role', 'radiogroup');
   });
+
+  // Intro screen: liquid flow, then the site opens (assets/js/intro.js runs right after it)
+  const intro = H.find(doc, (e) => H.getAttr(e, 'id') === 'preloader')[0];
+  if (intro) {
+    H.setAttr(intro, 'class', 'preloader');
+    H.setAttr(intro, 'aria-hidden', 'true');
+    H.setInner(intro, INTRO_HTML);
+    const siblings = intro.parent.children;
+    siblings.splice(siblings.indexOf(intro) + 1, 0, { type: 'text', raw: true, text: '\n    <script src="/assets/js/intro.js"></script>' });
+  }
 
   // Drop HTML comments (old commented-out markup, notes) from the output
   H.walk(doc, (n) => {
@@ -281,6 +329,8 @@ function buildPage(file, lang) {
   html = html.replace(/(["'(\s,])(?:\.\.\/)*(assets|chatbot)\//g, '$1/$2/');
   // Per-language runtime strings instead of the 100 KB all-language file
   html = html.replace(/<script src="\/assets\/js\/translations\.js"([^>]*)><\/script>/, '<script src="/assets/js/i18n-' + lang + '.js"$1></script>');
+  // Version every script and stylesheet so browsers fetch the new file after each deploy
+  html = html.replace(/((?:src|href)=")(\/(?:assets|chatbot)\/[^"?#]+\.(?:js|css))(")/g, (m, a, url, b) => a + versioned(url) + b);
 
   const out = outFile(p, lang);
   fs.mkdirSync(path.dirname(out), { recursive: true });
@@ -310,6 +360,30 @@ for (const lang of LANGS) {
     path.join(DIST, 'assets/js/i18n-' + lang + '.js'),
     '/* generated by scripts/build.js */\nwindow.DADA_TRANSLATIONS = window.DADA_TRANSLATIONS || {};\nwindow.DADA_TRANSLATIONS.' + lang + ' = ' + JSON.stringify(pack) + ';\n'
   );
+}
+
+// French: no separate URLs. The full dictionary is loaded on demand when a visitor picks FR,
+// and assets/js/i18n.js swaps every [data-i18n] text on the page.
+{
+  const fr = Object.assign({}, UI.fr || {});
+  let missingFr = 0;
+  for (const [k, v] of Object.entries(CONTENT)) {
+    if (v.fr) fr[k] = v.fr;
+    else missingFr++;
+  }
+  const frMeta = {};
+  for (const [p, m] of Object.entries(SEO.meta || {})) if (m.fr) frMeta[p] = m.fr;
+  fs.writeFileSync(
+    path.join(DIST, 'assets/js/i18n-fr.js'),
+    '/* generated by scripts/build.js - French dictionary, loaded only when a visitor selects FR */\n' +
+    'window.DADA_TRANSLATIONS = window.DADA_TRANSLATIONS || {};\n' +
+    'window.DADA_TRANSLATIONS.fr = ' + JSON.stringify(fr) + ';\n' +
+    'window.DADA_FR_META = ' + JSON.stringify(frMeta) + ';\n'
+  );
+  if (missingFr) warnings.push(missingFr + ' content string(s) have no French translation yet (i18n/content.json "fr")');
+  // point the language switcher at the versioned dictionary (fresh copy after every deploy)
+  const i18nJs = path.join(DIST, 'assets/js/i18n.js');
+  fs.writeFileSync(i18nJs, fs.readFileSync(i18nJs, 'utf8').replace("'/assets/js/i18n-fr.js'", "'" + versioned('/assets/js/i18n-fr.js') + "'"));
 }
 
 for (const file of PAGES) for (const lang of LANGS) buildPage(file, lang);

@@ -9,6 +9,10 @@
       "en": {
         "title": "Why Branding Matters for Growing Businesses in Berlin | Haus of DADA Blog",
         "description": "Why a strong brand identity is the most important investment for growing businesses in Berlin – and how it directly drives revenue, trust and competitive positioning."
+      },
+      "fr": {
+        "title": "Pourquoi le branding est décisif pour les entreprises en croissance à Berlin | Blog Haus of DADA",
+        "description": "Pourquoi une identité de marque forte est l’investissement le plus important pour les entreprises en croissance à Berlin, et comment elle agit sur le chiffre d’affaires, la confiance et le positionnement."
       }
     },
     "/blog/digital-marketing-startups": {
@@ -19,6 +23,10 @@
       "en": {
         "title": "How Digital Marketing Helps Startups Scale Faster | Haus of DADA Blog",
         "description": "The digital marketing strategies that help Berlin startups scale faster – from paid social and Google Ads to content marketing, SEO and email funnels."
+      },
+      "fr": {
+        "title": "Comment le marketing digital aide les startups à croître plus vite | Blog Haus of DADA",
+        "description": "Les stratégies de marketing digital qui aident les startups berlinoises à grandir plus vite : réseaux sociaux payants, Google Ads, content marketing, SEO et e-mail."
       }
     },
     "/blog/ui-ux-design-trends-2026": {
@@ -29,6 +37,10 @@
       "en": {
         "title": "UI/UX Design Trends 2026: What Every Brand Should Know | Haus of DADA Blog",
         "description": "From AI-native interfaces to spatial design and micro-animation systems – the UI/UX design trends shaping digital products in 2026, and how to implement them."
+      },
+      "fr": {
+        "title": "Tendances UI/UX 2026 : ce que toute marque doit savoir | Blog Haus of DADA",
+        "description": "Des interfaces natives IA au design spatial et aux micro-animations : les tendances UI/UX qui façonnent les produits numériques en 2026, et comment les appliquer."
       }
     },
     "/configurator": {
@@ -39,6 +51,10 @@
       "en": {
         "title": "3D Product Configurator | Haus of DADA Berlin",
         "description": "Interactive 3D product configurators by Haus of DADA: rotate, customise and visualise products in real-time 3D – built for your online store."
+      },
+      "fr": {
+        "title": "Configurateur de produits 3D | Haus of DADA Berlin",
+        "description": "Configurateurs de produits 3D interactifs par Haus of DADA : faites pivoter, personnalisez et visualisez vos produits en 3D temps réel, sur mesure pour votre boutique en ligne."
       }
     },
     "/services/branding-berlin": {
@@ -49,6 +65,10 @@
       "en": {
         "title": "Branding Agency Berlin | Brand Identity & Logo Design | Haus of DADA",
         "description": "Branding agency in Berlin: bold brand identities with logo, visual system and brand guidelines for startups and growing businesses in Germany. From €999."
+      },
+      "fr": {
+        "title": "Agence de branding Berlin | Identité de marque & logo | Haus of DADA",
+        "description": "Agence de branding à Berlin : identités de marque audacieuses avec logo, système visuel et charte graphique pour startups et entreprises en croissance. Dès €999."
       }
     },
     "/services/commercial-production-berlin": {
@@ -59,6 +79,10 @@
       "en": {
         "title": "Video Production & Commercial Photography Berlin | Haus of DADA",
         "description": "In-house video production and commercial photography in Berlin: concept, shoot, direction and post-production for cinema-grade brand content. From €999/day."
+      },
+      "fr": {
+        "title": "Production vidéo & photographie publicitaire Berlin | Haus of DADA",
+        "description": "Production vidéo et photographie publicitaire en interne à Berlin : concept, tournage, réalisation et postproduction pour des contenus de marque de qualité cinéma. Dès €999/jour."
       }
     },
     "/services/digital-marketing-berlin": {
@@ -69,6 +93,10 @@
       "en": {
         "title": "Digital Marketing Agency Berlin | Performance Marketing | Haus of DADA",
         "description": "Digital marketing agency in Berlin: paid social, Google Ads, SEO, content and email – combined with in-house creative production for measurable growth. From €499/month."
+      },
+      "fr": {
+        "title": "Agence de marketing digital Berlin | Marketing à la performance | Haus of DADA",
+        "description": "Agence de marketing digital à Berlin : réseaux sociaux payants, Google Ads, SEO, contenus et e-mail, avec production créative interne pour une croissance mesurable. Dès €499/mois."
       }
     },
     "/services/motion-graphics-berlin": {
@@ -79,6 +107,10 @@
       "en": {
         "title": "Motion Graphics Agency Berlin | Animation & Explainer Videos | Haus of DADA",
         "description": "Motion graphics agency in Berlin: social media reels, animated explainer videos, logo animations and 2D/3D motion content, produced fully in-house. From €499/reel."
+      },
+      "fr": {
+        "title": "Agence de motion design Berlin | Animation & vidéos explicatives | Haus of DADA",
+        "description": "Agence de motion design à Berlin : reels, vidéos explicatives animées, animations de logo et contenus 2D/3D, entièrement produits en interne. Dès €499/reel."
       }
     },
     "/services/ui-ux-design-berlin": {
@@ -89,6 +121,10 @@
       "en": {
         "title": "UI/UX Design Agency Berlin | App & Product Design | Haus of DADA",
         "description": "UI/UX design agency in Berlin: intuitive, conversion-optimised interfaces for apps, SaaS dashboards and websites. Figma-first and user-centred. From €499."
+      },
+      "fr": {
+        "title": "Agence de design UI/UX Berlin | Design d’applications & de produits | Haus of DADA",
+        "description": "Agence de design UI/UX à Berlin : interfaces intuitives et optimisées pour la conversion pour applications, tableaux de bord SaaS et sites web. Figma d’abord. Dès €499."
       }
     },
     "/services/web-development-berlin": {
@@ -99,6 +135,10 @@
       "en": {
         "title": "Web Development Agency Berlin | Websites & Web Apps | Haus of DADA",
         "description": "Web development in Berlin: fast, SEO-optimised websites and web apps built with Next.js, React, Webflow or WordPress – Lighthouse 90+. From €999."
+      },
+      "fr": {
+        "title": "Agence de développement web Berlin | Sites & applications web | Haus of DADA",
+        "description": "Développement web à Berlin : sites et applications web rapides et optimisés pour le SEO avec Next.js, React, Webflow ou WordPress, Lighthouse 90+. Dès €999."
       }
     },
     "/services/software-development-berlin": {
@@ -109,6 +149,10 @@
       "en": {
         "title": "Software Development Agency Berlin | Custom Software & Web Apps | Haus of DADA",
         "description": "Software agency in Berlin: custom software, web apps, SaaS, integrations and AI automation – from idea to production, with a fixed-price quote after a free discovery call."
+      },
+      "fr": {
+        "title": "Agence de développement logiciel Berlin | Logiciels sur mesure | Haus of DADA",
+        "description": "Agence logicielle à Berlin : logiciels sur mesure, applications web, SaaS, intégrations et automatisation IA, avec un devis à prix fixe après un premier échange gratuit."
       }
     },
     "/services/app-development-berlin": {
@@ -119,6 +163,10 @@
       "en": {
         "title": "App Development Agency Berlin | iOS & Android Apps | Haus of DADA",
         "description": "App development agency in Berlin: iOS and Android apps from one codebase – from UX design and prototype to development and App Store launch. Fixed-price quote after a free call."
+      },
+      "fr": {
+        "title": "Agence de développement d’applications Berlin | iOS & Android | Haus of DADA",
+        "description": "Agence d’applications à Berlin : applications iOS et Android à partir d’une base de code, du design UX à la publication sur l’App Store. Devis à prix fixe."
       }
     },
     "/services/social-media-marketing-berlin": {
@@ -129,6 +177,10 @@
       "en": {
         "title": "Social Media Marketing Agency Berlin | Instagram, TikTok & LinkedIn | Haus of DADA",
         "description": "Social media agency in Berlin: strategy, content production, community management and social ads for Instagram, TikTok and LinkedIn – with an in-house creative team. From €499/month."
+      },
+      "fr": {
+        "title": "Agence social media Berlin | Instagram, TikTok & LinkedIn | Haus of DADA",
+        "description": "Agence social media à Berlin : stratégie, production de contenus, community management et publicité pour Instagram, TikTok et LinkedIn. Dès €499/mois."
       }
     },
     "/blog/software-agentur-freelancer-inhouse": {
@@ -139,6 +191,10 @@
       "en": {
         "title": "Software Agency, Freelancer or In-House Team? How to Choose | Haus of DADA",
         "description": "Software agency, freelancer or your own developers? Pros and cons, the right questions to ask and a clear decision guide for startups and SMEs in Germany."
+      },
+      "fr": {
+        "title": "Agence logicielle, freelance ou équipe interne ? Bien choisir | Haus of DADA",
+        "description": "Agence logicielle, freelance ou vos propres développeurs ? Avantages, inconvénients et guide de décision clair pour les startups et PME en Allemagne."
       }
     },
     "/blog/social-media-marketing-kmu-berlin": {
@@ -149,6 +205,10 @@
       "en": {
         "title": "Social Media Marketing for Small Businesses: A Practical 2026 Guide | Haus of DADA",
         "description": "Social media marketing for small and mid-sized businesses: goals, choosing platforms, content planning, production, ads, metrics and German legal basics – step by step."
+      },
+      "fr": {
+        "title": "Marketing sur les réseaux sociaux pour PME : guide pratique 2026 | Haus of DADA",
+        "description": "Réseaux sociaux pour PME : objectifs, plateformes, calendrier éditorial, production, publicité, indicateurs et bases juridiques en Allemagne, étape par étape."
       }
     }
   },
