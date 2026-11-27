@@ -313,7 +313,8 @@ function buildPage(file, lang) {
     // links inside already-translated raw HTML chunks
     H.walk(doc, (n) => {
       if (n.type === 'text' && n.raw && /href="\//.test(n.text) && !(n.parent && n.parent.name === 'script')) {
-        n.text = n.text.replace(/href="(\/[^"]*)"/g, (m, h) => 'href="' + localizeHref(h, lang) + '"');
+        // only real href attributes: "data-href" on the language buttons must keep its target
+        n.text = n.text.replace(/(^|[\s<])href="(\/[^"]*)"/g, (m, pre, h) => pre + 'href="' + localizeHref(h, lang) + '"');
       }
     });
   }
