@@ -74,6 +74,21 @@
               "@type": "Question",
               "name": "Welche Technologien verwendet ihr?",
               "acceptedAnswer": { "@type": "Answer", "text": "Wir entwickeln mit Webflow, Next.js, React und Custom HTML/CSS — je nach Anforderungen und Budget." }
+            },
+            {
+              "@type": "Question",
+              "name": "Wie lange dauert es, eine Website erstellen zu lassen?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Die meisten Unternehmenswebsites gehen innerhalb weniger Wochen online. Mit dem Festpreisangebot erhalten Sie einen konkreten Zeitplan mit Meilensteinen." }
+            },
+            {
+              "@type": "Question",
+              "name": "Übernehmt ihr auch den Relaunch einer bestehenden Website?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Ja. Wir modernisieren bestehende Websites, sichern Ihre Google-Rankings mit sauberen Weiterleitungen und ziehen Ihre Inhalte auf ein schnelleres System um." }
+            },
+            {
+              "@type": "Question",
+              "name": "Ist SEO beim Webdesign inklusive?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Ja. Jede Website enthält eine SEO-Grundlage: saubere Überschriften, schnelle Ladezeiten, strukturierte Daten, Sitemap sowie die Einrichtung von Google Analytics 4 und Search Console." }
             }
           ]
         }
@@ -107,6 +122,14 @@
         .svc-content__body ul { list-style: none; padding: 0; margin: 0 0 var(--sp-5); }
         .svc-content__body ul li { font-family: var(--font-body); color: var(--grey-300); padding: var(--sp-2) 0 var(--sp-2) var(--sp-6); position: relative; border-bottom: 1px solid rgba(255,255,255,.04); }
         .svc-content__body ul li::before { content: '→'; position: absolute; left: 0; color: var(--orange); font-weight: 700; }
+        .svc-faq { padding: 0 0 var(--sp-16); }
+        .svc-faq__list { max-width: 860px; margin-top: var(--sp-8); }
+        .svc-faq details { border-bottom: 1px solid rgba(255,255,255,.08); padding: var(--sp-5) 0; }
+        .svc-faq summary { cursor: pointer; list-style: none; font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: var(--white); display: flex; justify-content: space-between; gap: var(--sp-4); }
+        .svc-faq summary::-webkit-details-marker { display: none; }
+        .svc-faq summary::after { content: '+'; color: var(--orange); font-weight: 700; }
+        .svc-faq details[open] summary::after { content: '–'; }
+        .svc-faq details p { font-family: var(--font-body); color: var(--grey-300); line-height: 1.8; margin: var(--sp-3) 0 0; }
         .svc-deliverables { background: rgba(255,255,255,.02); border: 1px solid rgba(255,255,255,.07); border-radius: 16px; padding: var(--sp-8); }
         .svc-deliverables h3 { font-family: var(--font-display); font-size: 1rem; font-weight: 700; color: var(--orange); letter-spacing: .08em; text-transform: uppercase; margin-bottom: var(--sp-5); }
         .svc-deliverables ul { list-style: none; padding: 0; margin: 0; }
@@ -295,6 +318,35 @@
                         <li data-i18n="t_119dfc6ec2">Structured data &amp; schema markup</li>
                     </ul>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="svc-faq">
+        <div class="container">
+            <h2 class="section-heading" data-i18n="web_faq_0" data-i18n-html="true">Web Design Berlin: Frequently Asked Questions</h2>
+            <div class="svc-faq__list">
+                <details>
+                    <summary data-i18n="web_faq_1" data-i18n-html="true">How much does a professional website in Berlin cost?</summary>
+                    <p data-i18n="web_faq_2" data-i18n-html="true">Our web projects start at €999. The price depends on scope, complexity and the technology stack you need.</p>
+                </details>
+                <details>
+                    <summary data-i18n="web_faq_3" data-i18n-html="true">Which technologies do you use?</summary>
+                    <p data-i18n="web_faq_4" data-i18n-html="true">We build with Webflow, Next.js, React and custom HTML/CSS, depending on your requirements and budget.</p>
+                </details>
+                <details>
+                    <summary data-i18n="web_faq_5" data-i18n-html="true">How long does it take to have a website built?</summary>
+                    <p data-i18n="web_faq_6" data-i18n-html="true">Most business websites go live within a few weeks. Together with the fixed-price quote you receive a concrete schedule with milestones.</p>
+                </details>
+                <details>
+                    <summary data-i18n="web_faq_7" data-i18n-html="true">Do you also relaunch existing websites?</summary>
+                    <p data-i18n="web_faq_8" data-i18n-html="true">Yes. We modernise existing websites, protect your Google rankings with clean redirects and move your content to a faster system.</p>
+                </details>
+                <details>
+                    <summary data-i18n="web_faq_9" data-i18n-html="true">Is SEO included in the web design?</summary>
+                    <p data-i18n="web_faq_10" data-i18n-html="true">Yes. Every website includes an SEO foundation: clean headings, fast loading, structured data, a sitemap and set-up of Google Analytics 4 and Search Console.</p>
+                </details>
             </div>
         </div>
     </section>

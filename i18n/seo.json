@@ -45,16 +45,16 @@
     },
     "/configurator": {
       "de": {
-        "title": "3D-Produktkonfigurator | Haus of DADA Berlin",
-        "description": "Interaktive 3D-Produktkonfiguratoren von Haus of DADA: Produkte in Echtzeit-3D drehen, anpassen und visualisieren – individuell für Ihren Onlineshop entwickelt."
+        "title": "3D-Konfigurator erstellen lassen | 3D-Produktkonfigurator Berlin",
+        "description": "3D-Produktkonfiguratoren aus Berlin: Kunden drehen, gestalten und bepreisen Ihr Produkt in Echtzeit-3D im Browser. Mit Shopify- & WooCommerce-Anbindung und AR. Live-Demos ansehen."
       },
       "en": {
-        "title": "3D Product Configurator | Haus of DADA Berlin",
-        "description": "Interactive 3D product configurators by Haus of DADA: rotate, customise and visualise products in real-time 3D – built for your online store."
+        "title": "3D Product Configurator Development Berlin | Haus of DADA",
+        "description": "3D product configurators from Berlin: customers rotate, customise and price your product in real-time 3D in the browser. Shopify & WooCommerce integration and AR. See the live demos."
       },
       "fr": {
-        "title": "Configurateur de produits 3D | Haus of DADA Berlin",
-        "description": "Configurateurs de produits 3D interactifs par Haus of DADA : faites pivoter, personnalisez et visualisez vos produits en 3D temps réel, sur mesure pour votre boutique en ligne."
+        "title": "Création de configurateur de produits 3D | Haus of DADA Berlin",
+        "description": "Configurateurs de produits 3D conçus à Berlin : vos clients font pivoter, personnalisent et chiffrent votre produit en 3D temps réel. Intégration Shopify et WooCommerce, RA. Voir les démos."
       }
     },
     "/services/branding-berlin": {
@@ -129,15 +129,15 @@
     },
     "/services/web-development-berlin": {
       "de": {
-        "title": "Webentwicklung Agentur Berlin | Websites & Web-Apps | Haus of DADA",
+        "title": "Webdesign & Webentwicklung Berlin | Website erstellen lassen | Haus of DADA",
         "description": "Webentwicklung in Berlin: schnelle, SEO-optimierte Websites und Web-Apps mit Next.js, React, Webflow oder WordPress – Lighthouse 90+. Ab €999."
       },
       "en": {
-        "title": "Web Development Agency Berlin | Websites & Web Apps | Haus of DADA",
+        "title": "Web Design & Development Berlin | Website Agency | Haus of DADA",
         "description": "Web development in Berlin: fast, SEO-optimised websites and web apps built with Next.js, React, Webflow or WordPress – Lighthouse 90+. From €999."
       },
       "fr": {
-        "title": "Agence de développement web Berlin | Sites & applications web | Haus of DADA",
+        "title": "Création de site web & développement web Berlin | Haus of DADA",
         "description": "Développement web à Berlin : sites et applications web rapides et optimisés pour le SEO avec Next.js, React, Webflow ou WordPress, Lighthouse 90+. Dès €999."
       }
     },
@@ -840,6 +840,86 @@
     [
       "Instagram TikTok LinkedIn Unternehmen",
       "Instagram TikTok LinkedIn for business"
+    ],
+    [
+      "3D-Produktkonfigurator Entwicklung",
+      "3D product configurator development"
+    ],
+    [
+      "3D-Produktkonfigurator Berlin",
+      "3D Product Configurator Berlin"
+    ],
+    [
+      "Individuelle 3D-Produktkonfiguratoren für Onlineshops, Hersteller und Marken: Produkte in Echtzeit-3D im Browser drehen, anpassen und bepreisen – mit Shop-Anbindung und AR-Ansicht.",
+      "Custom 3D product configurators for online shops, manufacturers and brands: rotate, customise and price products in real-time 3D in the browser, with shop integration and AR view."
+    ],
+    [
+      "3D-Konfigurator",
+      "3D Configurator"
+    ],
+    [
+      "Was kostet ein 3D-Produktkonfigurator?",
+      "What does a 3D product configurator cost?"
+    ],
+    [
+      "Das hängt von der Anzahl der Produkte, Varianten und Schnittstellen ab. Nach einem kostenlosen Erstgespräch erhalten Sie innerhalb von 48 Stunden ein Festpreisangebot.",
+      "It depends on the number of products, variants and integrations. After a free discovery call you receive a fixed-price quote within 48 hours."
+    ],
+    [
+      "Wie lange dauert die Entwicklung eines 3D-Konfigurators?",
+      "How long does it take to develop a 3D configurator?"
+    ],
+    [
+      "Ein Konfigurator für ein Produkt mit seinen wichtigsten Varianten ist in der Regel nach wenigen Wochen live. Größere Sortimente liefern wir in Etappen, damit Sie früh starten können.",
+      "A configurator for one product and its main variants is usually live within a few weeks. Larger ranges are delivered in stages so you can launch early."
+    ],
+    [
+      "Funktioniert der 3D-Konfigurator auf dem Smartphone?",
+      "Does the 3D configurator work on smartphones?"
+    ],
+    [
+      "Ja. Der Konfigurator läuft direkt im Browser auf iOS, Android und Desktop – ohne App und ohne Plugin.",
+      "Yes. It runs directly in the browser on iOS, Android and desktop, with no app and no plugin."
+    ],
+    [
+      "Lässt sich der Konfigurator in Shopify oder WooCommerce einbinden?",
+      "Can the configurator be integrated into Shopify or WooCommerce?"
+    ],
+    [
+      "Ja. Wir binden ihn in Ihren bestehenden Shop oder Ihre Website ein und übergeben die gewählte Konfiguration direkt in den Warenkorb.",
+      "Yes. We embed it in your existing shop or website and pass the chosen configuration straight into the cart."
+    ],
+    [
+      "Was brauchen Sie von uns?",
+      "What do you need from us?"
+    ],
+    [
+      "CAD-Daten, Produktfotos oder ein Muster sowie Ihre Liste mit Varianten und Preisen. Daraus erstellen wir web-optimierte 3D-Modelle.",
+      "CAD files, product photos or a sample, plus your list of variants and prices. We create web-optimised 3D models from these."
+    ],
+    [
+      "Wie lange dauert es, eine Website erstellen zu lassen?",
+      "How long does it take to have a website built?"
+    ],
+    [
+      "Die meisten Unternehmenswebsites gehen innerhalb weniger Wochen online. Mit dem Festpreisangebot erhalten Sie einen konkreten Zeitplan mit Meilensteinen.",
+      "Most business websites go live within a few weeks. Together with the fixed-price quote you receive a concrete schedule with milestones."
+    ],
+    [
+      "Übernehmt ihr auch den Relaunch einer bestehenden Website?",
+      "Do you also relaunch existing websites?"
+    ],
+    [
+      "Ja. Wir modernisieren bestehende Websites, sichern Ihre Google-Rankings mit sauberen Weiterleitungen und ziehen Ihre Inhalte auf ein schnelleres System um.",
+      "Yes. We modernise existing websites, protect your Google rankings with clean redirects and move your content to a faster system."
+    ],
+    [
+      "Ist SEO beim Webdesign inklusive?",
+      "Is SEO included in the web design?"
+    ],
+    [
+      "Ja. Jede Website enthält eine SEO-Grundlage: saubere Überschriften, schnelle Ladezeiten, strukturierte Daten, Sitemap sowie die Einrichtung von Google Analytics 4 und Search Console.",
+      "Yes. Every website includes an SEO foundation: clean headings, fast loading, structured data, a sitemap and set-up of Google Analytics 4 and Search Console."
     ]
   ]
 }

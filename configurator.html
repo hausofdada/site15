@@ -36,6 +36,65 @@
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon.svg">
     <link rel="shortcut icon" href="assets/favicon.svg">
     <meta name="theme-color" content="#FF4200">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://hausofdada.com/configurator#service",
+          "serviceType": "3D-Produktkonfigurator Entwicklung",
+          "name": "3D-Produktkonfigurator Berlin",
+          "description": "Individuelle 3D-Produktkonfiguratoren für Onlineshops, Hersteller und Marken: Produkte in Echtzeit-3D im Browser drehen, anpassen und bepreisen – mit Shop-Anbindung und AR-Ansicht.",
+          "provider": { "@id": "https://hausofdada.com/#organization" },
+          "areaServed": [ { "@type": "City", "name": "Berlin" }, { "@type": "Country", "name": "Deutschland" } ],
+          "url": "https://hausofdada.com/configurator"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://hausofdada.com/" },
+            { "@type": "ListItem", "position": 2, "name": "3D-Konfigurator", "item": "https://hausofdada.com/configurator" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "Was kostet ein 3D-Produktkonfigurator?", "acceptedAnswer": { "@type": "Answer", "text": "Das hängt von der Anzahl der Produkte, Varianten und Schnittstellen ab. Nach einem kostenlosen Erstgespräch erhalten Sie innerhalb von 48 Stunden ein Festpreisangebot." } },
+            { "@type": "Question", "name": "Wie lange dauert die Entwicklung eines 3D-Konfigurators?", "acceptedAnswer": { "@type": "Answer", "text": "Ein Konfigurator für ein Produkt mit seinen wichtigsten Varianten ist in der Regel nach wenigen Wochen live. Größere Sortimente liefern wir in Etappen, damit Sie früh starten können." } },
+            { "@type": "Question", "name": "Funktioniert der 3D-Konfigurator auf dem Smartphone?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Der Konfigurator läuft direkt im Browser auf iOS, Android und Desktop – ohne App und ohne Plugin." } },
+            { "@type": "Question", "name": "Lässt sich der Konfigurator in Shopify oder WooCommerce einbinden?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Wir binden ihn in Ihren bestehenden Shop oder Ihre Website ein und übergeben die gewählte Konfiguration direkt in den Warenkorb." } },
+            { "@type": "Question", "name": "Was brauchen Sie von uns?", "acceptedAnswer": { "@type": "Answer", "text": "CAD-Daten, Produktfotos oder ein Muster sowie Ihre Liste mit Varianten und Preisen. Daraus erstellen wir web-optimierte 3D-Modelle." } }
+          ]
+        }
+      ]
+    }
+    </script>
+    <style>
+        .svc-content { padding: var(--sp-16) 0; }
+        .svc-content__grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-12); }
+        .svc-content__body h2 { font-family: var(--font-display); font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: var(--weight-black); color: var(--white); margin-bottom: var(--sp-5); }
+        .svc-content__body h3 { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--white); margin: var(--sp-8) 0 var(--sp-3); }
+        .svc-content__body p { font-family: var(--font-body); color: var(--grey-300); line-height: 1.8; margin-bottom: var(--sp-5); }
+        .svc-content__body ul { list-style: none; padding: 0; margin: 0 0 var(--sp-5); }
+        .svc-content__body ul li { font-family: var(--font-body); color: var(--grey-300); padding: var(--sp-2) 0 var(--sp-2) var(--sp-6); position: relative; border-bottom: 1px solid rgba(255,255,255,.04); }
+        .svc-content__body ul li::before { content: '→'; position: absolute; left: 0; color: var(--orange); font-weight: 700; }
+        .svc-deliverables { background: rgba(255,255,255,.02); border: 1px solid rgba(255,255,255,.07); border-radius: 16px; padding: var(--sp-8); }
+        .svc-deliverables h3 { font-family: var(--font-display); font-size: 1rem; font-weight: 700; color: var(--orange); letter-spacing: .08em; text-transform: uppercase; margin-bottom: var(--sp-5); }
+        .svc-deliverables ul { list-style: none; padding: 0; margin: 0; }
+        .svc-deliverables ul li { font-family: var(--font-body); color: var(--grey-200); padding: var(--sp-3) 0; display: flex; align-items: flex-start; gap: var(--sp-3); border-bottom: 1px solid rgba(255,255,255,.05); }
+        .svc-deliverables ul li:last-child { border-bottom: none; }
+        .svc-deliverables ul li::before { content: '✓'; color: var(--orange); font-weight: 700; flex-shrink: 0; margin-top: 2px; }
+        .svc-faq { padding: 0 0 var(--sp-16); }
+        .svc-faq__list { max-width: 860px; margin-top: var(--sp-8); }
+        .svc-faq details { border-bottom: 1px solid rgba(255,255,255,.08); padding: var(--sp-5) 0; }
+        .svc-faq summary { cursor: pointer; list-style: none; font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: var(--white); display: flex; justify-content: space-between; gap: var(--sp-4); }
+        .svc-faq summary::-webkit-details-marker { display: none; }
+        .svc-faq summary::after { content: '+'; color: var(--orange); font-weight: 700; }
+        .svc-faq details[open] summary::after { content: '–'; }
+        .svc-faq details p { font-family: var(--font-body); color: var(--grey-300); line-height: 1.8; margin: var(--sp-3) 0 0; }
+        @media (max-width: 768px) { .svc-content__grid { grid-template-columns: 1fr; } }
+    </style>
 </head>
 
 <body class="nav-overlay bg-black">
@@ -389,6 +448,77 @@
             </div><!-- /.configurator-gallery -->
 
         </div>
+
+        <!-- SEO CONTENT -->
+        <section class="svc-content">
+            <div class="container svc-content__grid">
+                <div class="svc-content__body">
+                    <h2 data-i18n="cfg_1" data-i18n-html="true">3D Product Configurators, Built in Berlin</h2>
+                    <p data-i18n="cfg_2" data-i18n-html="true">A 3D configurator lets your customers rotate, customise and price your product in the browser before they buy. Colours, materials, sizes and add-ons update in real time. Haus of DADA designs and develops custom 3D product configurators for online shops, manufacturers and brands in Berlin, across Germany and throughout Europe.</p>
+                    <h3 data-i18n="cfg_3" data-i18n-html="true">What a 3D Configurator Does for Your Business</h3>
+                    <ul>
+                        <li data-i18n="cfg_4" data-i18n-html="true"><strong>Fewer returns</strong> — customers see exactly what they are ordering</li>
+                        <li data-i18n="cfg_5" data-i18n-html="true"><strong>Higher conversion</strong> — an interactive product sells better than static photos</li>
+                        <li data-i18n="cfg_6" data-i18n-html="true"><strong>Fewer sales questions</strong> — variants, options and prices explained by the product itself</li>
+                        <li data-i18n="cfg_7" data-i18n-html="true"><strong>One 3D model for everything</strong> — online shop, ads, social media and AR</li>
+                    </ul>
+                    <h3 data-i18n="cfg_8" data-i18n-html="true">Industries We Build Configurators For</h3>
+                    <p data-i18n="cfg_9" data-i18n-html="true">Furniture and interiors, fashion and footwear, luggage and bags, sporting goods and helmets, machinery and industrial products, packaging and custom merchandise. The live demos above show a trolley, a sneaker and a product studio.</p>
+                    <h3 data-i18n="cfg_10" data-i18n-html="true">How We Build Your 3D Configurator</h3>
+                    <ul>
+                        <li data-i18n="cfg_11" data-i18n-html="true"><strong>3D modelling</strong> — from your CAD files, photos or samples, optimised for the web</li>
+                        <li data-i18n="cfg_12" data-i18n-html="true"><strong>Configuration logic</strong> — materials, colours, parts, rules and live pricing</li>
+                        <li data-i18n="cfg_13" data-i18n-html="true"><strong>Real-time WebGL</strong> — runs in every modern browser on desktop and mobile, with no app or plugin</li>
+                        <li data-i18n="cfg_14" data-i18n-html="true"><strong>Shop integration</strong> — embedded in Shopify, WooCommerce, Shopware or your own platform, with add-to-cart</li>
+                        <li data-i18n="cfg_15" data-i18n-html="true"><strong>AR view</strong> — customers place the product in their own room with their smartphone (on request)</li>
+                    </ul>
+                    <p data-i18n="cfg_16" data-i18n-html="true">Want customers to configure your product themselves? Our <a href="/services/web-development-berlin" style="color:var(--orange)">web development</a> and <a href="/services/ui-ux-design-berlin" style="color:var(--orange)">UI/UX design</a> teams build the configurator into your site. <a href="/contact" style="color:var(--orange)">Book a free discovery call →</a></p>
+                </div>
+                <div>
+                    <div class="svc-deliverables">
+                        <h3 data-i18n="cfg_17" data-i18n-html="true">What's Included</h3>
+                        <ul>
+                            <li data-i18n="cfg_18" data-i18n-html="true">Web-optimised 3D models of your products</li>
+                            <li data-i18n="cfg_19" data-i18n-html="true">Configurator interface in your brand design</li>
+                            <li data-i18n="cfg_20" data-i18n-html="true">Variant, material and colour logic</li>
+                            <li data-i18n="cfg_21" data-i18n-html="true">Live price calculation</li>
+                            <li data-i18n="cfg_22" data-i18n-html="true">Embedding in your shop or website</li>
+                            <li data-i18n="cfg_23" data-i18n-html="true">Optimised for mobile and desktop</li>
+                            <li data-i18n="cfg_24" data-i18n-html="true">30 days of support after launch</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="svc-faq">
+            <div class="container">
+                <h2 class="section-heading" data-i18n="cfg_25" data-i18n-html="true">3D Configurator FAQ</h2>
+                <div class="svc-faq__list">
+                    <details>
+                        <summary data-i18n="cfg_26" data-i18n-html="true">What does a 3D product configurator cost?</summary>
+                        <p data-i18n="cfg_27" data-i18n-html="true">It depends on the number of products, variants and integrations. After a free discovery call you receive a fixed-price quote within 48 hours.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="cfg_28" data-i18n-html="true">How long does it take to develop a 3D configurator?</summary>
+                        <p data-i18n="cfg_29" data-i18n-html="true">A configurator for one product and its main variants is usually live within a few weeks. Larger ranges are delivered in stages so you can launch early.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="cfg_30" data-i18n-html="true">Does the 3D configurator work on smartphones?</summary>
+                        <p data-i18n="cfg_31" data-i18n-html="true">Yes. It runs directly in the browser on iOS, Android and desktop, with no app and no plugin.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="cfg_32" data-i18n-html="true">Can the configurator be integrated into Shopify or WooCommerce?</summary>
+                        <p data-i18n="cfg_33" data-i18n-html="true">Yes. We embed it in your existing shop or website and pass the chosen configuration straight into the cart.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="cfg_34" data-i18n-html="true">What do you need from us?</summary>
+                        <p data-i18n="cfg_35" data-i18n-html="true">CAD files, product photos or a sample, plus your list of variants and prices. We create web-optimised 3D models from these.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
     </main>
         
     

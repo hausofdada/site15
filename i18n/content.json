@@ -6200,5 +6200,327 @@
     "fr": "Logiciel · Marketing · Design",
     "src": "en",
     "page": "intro"
+  },
+  "cfg_1": {
+    "en": "3D Product Configurators, Built in Berlin",
+    "de": "3D-Produktkonfiguratoren aus Berlin",
+    "fr": "Configurateurs de produits 3D, conçus à Berlin",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_2": {
+    "en": "A 3D configurator lets your customers rotate, customise and price your product in the browser before they buy. Colours, materials, sizes and add-ons update in real time. Haus of DADA designs and develops custom 3D product configurators for online shops, manufacturers and brands in Berlin, across Germany and throughout Europe.",
+    "de": "Mit einem 3D-Konfigurator drehen, gestalten und bepreisen Ihre Kunden Ihr Produkt direkt im Browser, bevor sie kaufen. Farben, Materialien, Größen und Extras ändern sich in Echtzeit. Haus of DADA konzipiert und entwickelt individuelle 3D-Produktkonfiguratoren für Onlineshops, Hersteller und Marken in Berlin, in ganz Deutschland und europaweit.",
+    "fr": "Un configurateur 3D permet à vos clients de faire pivoter, personnaliser et chiffrer votre produit dans le navigateur avant l’achat. Couleurs, matériaux, tailles et options se mettent à jour en temps réel. Haus of DADA conçoit et développe des configurateurs de produits 3D sur mesure pour les boutiques en ligne, fabricants et marques à Berlin, en Allemagne et dans toute l’Europe.",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_3": {
+    "en": "What a 3D Configurator Does for Your Business",
+    "de": "Was ein 3D-Konfigurator für Ihr Unternehmen leistet",
+    "fr": "Ce qu’un configurateur 3D apporte à votre entreprise",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_4": {
+    "en": "<strong>Fewer returns</strong> — customers see exactly what they are ordering",
+    "de": "<strong>Weniger Retouren</strong> — Kunden sehen genau, was sie bestellen",
+    "fr": "<strong>Moins de retours</strong> — les clients voient exactement ce qu’ils commandent",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_5": {
+    "en": "<strong>Higher conversion</strong> — an interactive product sells better than static photos",
+    "de": "<strong>Mehr Conversions</strong> — ein interaktives Produkt verkauft besser als statische Fotos",
+    "fr": "<strong>Plus de conversions</strong> — un produit interactif se vend mieux que des photos statiques",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_6": {
+    "en": "<strong>Fewer sales questions</strong> — variants, options and prices explained by the product itself",
+    "de": "<strong>Weniger Rückfragen</strong> — Varianten, Optionen und Preise erklärt das Produkt selbst",
+    "fr": "<strong>Moins de questions commerciales</strong> — le produit explique lui-même variantes, options et prix",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_7": {
+    "en": "<strong>One 3D model for everything</strong> — online shop, ads, social media and AR",
+    "de": "<strong>Ein 3D-Modell für alles</strong> — Onlineshop, Werbeanzeigen, Social Media und AR",
+    "fr": "<strong>Un seul modèle 3D pour tout</strong> — boutique en ligne, publicités, réseaux sociaux et RA",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_8": {
+    "en": "Industries We Build Configurators For",
+    "de": "Branchen, für die wir Konfiguratoren bauen",
+    "fr": "Les secteurs pour lesquels nous créons des configurateurs",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_9": {
+    "en": "Furniture and interiors, fashion and footwear, luggage and bags, sporting goods and helmets, machinery and industrial products, packaging and custom merchandise. The live demos above show a trolley, a sneaker and a product studio.",
+    "de": "Möbel und Interior, Mode und Schuhe, Koffer und Taschen, Sportartikel und Helme, Maschinen und Industrieprodukte, Verpackungen und individuelles Merchandise. Die Live-Demos oben zeigen einen Trolley, einen Sneaker und ein Produktstudio.",
+    "fr": "Mobilier et décoration, mode et chaussures, bagages et sacs, articles de sport et casques, machines et produits industriels, emballages et merchandising personnalisé. Les démos ci-dessus présentent une valise, une sneaker et un studio produit.",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_10": {
+    "en": "How We Build Your 3D Configurator",
+    "de": "So entwickeln wir Ihren 3D-Konfigurator",
+    "fr": "Comment nous développons votre configurateur 3D",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_11": {
+    "en": "<strong>3D modelling</strong> — from your CAD files, photos or samples, optimised for the web",
+    "de": "<strong>3D-Modellierung</strong> — aus Ihren CAD-Daten, Fotos oder Mustern, optimiert für das Web",
+    "fr": "<strong>Modélisation 3D</strong> — à partir de vos fichiers CAO, photos ou échantillons, optimisée pour le web",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_12": {
+    "en": "<strong>Configuration logic</strong> — materials, colours, parts, rules and live pricing",
+    "de": "<strong>Konfigurationslogik</strong> — Materialien, Farben, Bauteile, Regeln und Live-Preise",
+    "fr": "<strong>Logique de configuration</strong> — matériaux, couleurs, pièces, règles et prix en direct",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_13": {
+    "en": "<strong>Real-time WebGL</strong> — runs in every modern browser on desktop and mobile, with no app or plugin",
+    "de": "<strong>Echtzeit-WebGL</strong> — läuft in jedem modernen Browser auf Desktop und Smartphone, ohne App oder Plugin",
+    "fr": "<strong>WebGL en temps réel</strong> — fonctionne dans tous les navigateurs modernes, sur ordinateur et mobile, sans application ni plugin",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_14": {
+    "en": "<strong>Shop integration</strong> — embedded in Shopify, WooCommerce, Shopware or your own platform, with add-to-cart",
+    "de": "<strong>Shop-Anbindung</strong> — eingebunden in Shopify, WooCommerce, Shopware oder Ihre eigene Plattform, mit Warenkorb-Übergabe",
+    "fr": "<strong>Intégration e-commerce</strong> — intégré à Shopify, WooCommerce, Shopware ou votre propre plateforme, avec ajout au panier",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_15": {
+    "en": "<strong>AR view</strong> — customers place the product in their own room with their smartphone (on request)",
+    "de": "<strong>AR-Ansicht</strong> — Kunden stellen das Produkt per Smartphone in den eigenen Raum (auf Wunsch)",
+    "fr": "<strong>Vue en RA</strong> — vos clients placent le produit chez eux avec leur smartphone (sur demande)",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_16": {
+    "en": "Want customers to configure your product themselves? Our <a href=\"/services/web-development-berlin\" style=\"color:var(--orange)\">web development</a> and <a href=\"/services/ui-ux-design-berlin\" style=\"color:var(--orange)\">UI/UX design</a> teams build the configurator into your site. <a href=\"/contact\" style=\"color:var(--orange)\">Book a free discovery call →</a>",
+    "de": "Sollen Ihre Kunden Ihr Produkt selbst konfigurieren? Unsere Teams für <a href=\"/services/web-development-berlin\" style=\"color:var(--orange)\">Webentwicklung</a> und <a href=\"/services/ui-ux-design-berlin\" style=\"color:var(--orange)\">UI/UX-Design</a> bauen den Konfigurator in Ihre Website ein. <a href=\"/contact\" style=\"color:var(--orange)\">Kostenloses Erstgespräch buchen →</a>",
+    "fr": "Vous souhaitez que vos clients configurent eux-mêmes votre produit ? Nos équipes <a href=\"/services/web-development-berlin\" style=\"color:var(--orange)\">développement web</a> et <a href=\"/services/ui-ux-design-berlin\" style=\"color:var(--orange)\">design UI/UX</a> intègrent le configurateur à votre site. <a href=\"/contact\" style=\"color:var(--orange)\">Réserver un appel découverte gratuit →</a>",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_17": {
+    "en": "What's Included",
+    "de": "Leistungsumfang",
+    "fr": "Ce qui est inclus",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_18": {
+    "en": "Web-optimised 3D models of your products",
+    "de": "Web-optimierte 3D-Modelle Ihrer Produkte",
+    "fr": "Modèles 3D de vos produits optimisés pour le web",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_19": {
+    "en": "Configurator interface in your brand design",
+    "de": "Konfigurator-Oberfläche in Ihrem Markendesign",
+    "fr": "Interface du configurateur aux couleurs de votre marque",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_20": {
+    "en": "Variant, material and colour logic",
+    "de": "Varianten-, Material- und Farblogik",
+    "fr": "Logique des variantes, matériaux et couleurs",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_21": {
+    "en": "Live price calculation",
+    "de": "Live-Preisberechnung",
+    "fr": "Calcul du prix en direct",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_22": {
+    "en": "Embedding in your shop or website",
+    "de": "Einbindung in Ihren Shop oder Ihre Website",
+    "fr": "Intégration à votre boutique ou votre site",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_23": {
+    "en": "Optimised for mobile and desktop",
+    "de": "Optimiert für Smartphone und Desktop",
+    "fr": "Optimisé pour mobile et ordinateur",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_24": {
+    "en": "30 days of support after launch",
+    "de": "30 Tage Support nach dem Launch",
+    "fr": "30 jours d’assistance après le lancement",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_25": {
+    "en": "3D Configurator FAQ",
+    "de": "Häufige Fragen zum 3D-Konfigurator",
+    "fr": "FAQ sur le configurateur 3D",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_26": {
+    "en": "What does a 3D product configurator cost?",
+    "de": "Was kostet ein 3D-Produktkonfigurator?",
+    "fr": "Combien coûte un configurateur de produits 3D ?",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_27": {
+    "en": "It depends on the number of products, variants and integrations. After a free discovery call you receive a fixed-price quote within 48 hours.",
+    "de": "Das hängt von der Anzahl der Produkte, Varianten und Schnittstellen ab. Nach einem kostenlosen Erstgespräch erhalten Sie innerhalb von 48 Stunden ein Festpreisangebot.",
+    "fr": "Cela dépend du nombre de produits, de variantes et d’intégrations. Après un appel découverte gratuit, vous recevez un devis à prix fixe sous 48 heures.",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_28": {
+    "en": "How long does it take to develop a 3D configurator?",
+    "de": "Wie lange dauert die Entwicklung eines 3D-Konfigurators?",
+    "fr": "Combien de temps faut-il pour développer un configurateur 3D ?",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_29": {
+    "en": "A configurator for one product and its main variants is usually live within a few weeks. Larger ranges are delivered in stages so you can launch early.",
+    "de": "Ein Konfigurator für ein Produkt mit seinen wichtigsten Varianten ist in der Regel nach wenigen Wochen live. Größere Sortimente liefern wir in Etappen, damit Sie früh starten können.",
+    "fr": "Un configurateur pour un produit et ses principales variantes est généralement en ligne en quelques semaines. Les gammes plus larges sont livrées par étapes pour un lancement rapide.",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_30": {
+    "en": "Does the 3D configurator work on smartphones?",
+    "de": "Funktioniert der 3D-Konfigurator auf dem Smartphone?",
+    "fr": "Le configurateur 3D fonctionne-t-il sur smartphone ?",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_31": {
+    "en": "Yes. It runs directly in the browser on iOS, Android and desktop, with no app and no plugin.",
+    "de": "Ja. Der Konfigurator läuft direkt im Browser auf iOS, Android und Desktop – ohne App und ohne Plugin.",
+    "fr": "Oui. Il fonctionne directement dans le navigateur sur iOS, Android et ordinateur, sans application ni plugin.",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_32": {
+    "en": "Can the configurator be integrated into Shopify or WooCommerce?",
+    "de": "Lässt sich der Konfigurator in Shopify oder WooCommerce einbinden?",
+    "fr": "Le configurateur peut-il être intégré à Shopify ou WooCommerce ?",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_33": {
+    "en": "Yes. We embed it in your existing shop or website and pass the chosen configuration straight into the cart.",
+    "de": "Ja. Wir binden ihn in Ihren bestehenden Shop oder Ihre Website ein und übergeben die gewählte Konfiguration direkt in den Warenkorb.",
+    "fr": "Oui. Nous l’intégrons à votre boutique ou votre site existant et transmettons la configuration choisie directement au panier.",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_34": {
+    "en": "What do you need from us?",
+    "de": "Was brauchen Sie von uns?",
+    "fr": "De quoi avez-vous besoin de notre part ?",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_35": {
+    "en": "CAD files, product photos or a sample, plus your list of variants and prices. We create web-optimised 3D models from these.",
+    "de": "CAD-Daten, Produktfotos oder ein Muster sowie Ihre Liste mit Varianten und Preisen. Daraus erstellen wir web-optimierte 3D-Modelle.",
+    "fr": "Des fichiers CAO, des photos produit ou un échantillon, ainsi que votre liste de variantes et de prix. Nous en tirons des modèles 3D optimisés pour le web.",
+    "src": "en",
+    "page": "configurator"
+  },
+  "web_faq_0": {
+    "en": "Web Design Berlin: Frequently Asked Questions",
+    "de": "Webdesign Berlin: Häufige Fragen",
+    "fr": "Création de site web à Berlin : questions fréquentes",
+    "src": "en",
+    "page": "services/web-development-berlin"
+  },
+  "web_faq_1": {
+    "en": "How much does a professional website in Berlin cost?",
+    "de": "Was kostet eine professionelle Website in Berlin?",
+    "fr": "Combien coûte un site web professionnel à Berlin ?",
+    "src": "en",
+    "page": "services/web-development-berlin"
+  },
+  "web_faq_2": {
+    "en": "Our web projects start at €999. The price depends on scope, complexity and the technology stack you need.",
+    "de": "Unsere Web-Projekte starten ab €999. Der Preis hängt vom Umfang, der Komplexität und dem gewünschten Technologie-Stack ab.",
+    "fr": "Nos projets web commencent à 999 €. Le prix dépend du périmètre, de la complexité et de la technologie choisie.",
+    "src": "en",
+    "page": "services/web-development-berlin"
+  },
+  "web_faq_3": {
+    "en": "Which technologies do you use?",
+    "de": "Welche Technologien verwendet ihr?",
+    "fr": "Quelles technologies utilisez-vous ?",
+    "src": "en",
+    "page": "services/web-development-berlin"
+  },
+  "web_faq_4": {
+    "en": "We build with Webflow, Next.js, React and custom HTML/CSS, depending on your requirements and budget.",
+    "de": "Wir entwickeln mit Webflow, Next.js, React und Custom HTML/CSS — je nach Anforderungen und Budget.",
+    "fr": "Nous développons avec Webflow, Next.js, React et du HTML/CSS sur mesure, selon vos besoins et votre budget.",
+    "src": "en",
+    "page": "services/web-development-berlin"
+  },
+  "web_faq_5": {
+    "en": "How long does it take to have a website built?",
+    "de": "Wie lange dauert es, eine Website erstellen zu lassen?",
+    "fr": "Combien de temps faut-il pour faire créer un site web ?",
+    "src": "en",
+    "page": "services/web-development-berlin"
+  },
+  "web_faq_6": {
+    "en": "Most business websites go live within a few weeks. Together with the fixed-price quote you receive a concrete schedule with milestones.",
+    "de": "Die meisten Unternehmenswebsites gehen innerhalb weniger Wochen online. Mit dem Festpreisangebot erhalten Sie einen konkreten Zeitplan mit Meilensteinen.",
+    "fr": "La plupart des sites d’entreprise sont en ligne en quelques semaines. Avec le devis à prix fixe, vous recevez un calendrier précis avec des jalons.",
+    "src": "en",
+    "page": "services/web-development-berlin"
+  },
+  "web_faq_7": {
+    "en": "Do you also relaunch existing websites?",
+    "de": "Übernehmt ihr auch den Relaunch einer bestehenden Website?",
+    "fr": "Refondez-vous aussi des sites existants ?",
+    "src": "en",
+    "page": "services/web-development-berlin"
+  },
+  "web_faq_8": {
+    "en": "Yes. We modernise existing websites, protect your Google rankings with clean redirects and move your content to a faster system.",
+    "de": "Ja. Wir modernisieren bestehende Websites, sichern Ihre Google-Rankings mit sauberen Weiterleitungen und ziehen Ihre Inhalte auf ein schnelleres System um.",
+    "fr": "Oui. Nous modernisons les sites existants, préservons votre référencement Google grâce à des redirections propres et migrons vos contenus vers un système plus rapide.",
+    "src": "en",
+    "page": "services/web-development-berlin"
+  },
+  "web_faq_9": {
+    "en": "Is SEO included in the web design?",
+    "de": "Ist SEO beim Webdesign inklusive?",
+    "fr": "Le SEO est-il inclus dans la création du site ?",
+    "src": "en",
+    "page": "services/web-development-berlin"
+  },
+  "web_faq_10": {
+    "en": "Yes. Every website includes an SEO foundation: clean headings, fast loading, structured data, a sitemap and set-up of Google Analytics 4 and Search Console.",
+    "de": "Ja. Jede Website enthält eine SEO-Grundlage: saubere Überschriften, schnelle Ladezeiten, strukturierte Daten, Sitemap sowie die Einrichtung von Google Analytics 4 und Search Console.",
+    "fr": "Oui. Chaque site inclut une base SEO : titres structurés, chargement rapide, données structurées, sitemap et configuration de Google Analytics 4 et Search Console.",
+    "src": "en",
+    "page": "services/web-development-berlin"
   }
 }
