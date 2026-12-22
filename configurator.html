@@ -355,6 +355,7 @@
             <div class="configurator-gallery">
 
                 <!-- CONFIGURATOR CARD 1 (Row 1, Left) -->
+                <article class="configurator-item">
                 <div class="configurator-window">
                     <div class="configurator-window__bar">
                         <div class="configurator-window__left">
@@ -380,10 +381,20 @@
                             allow="fullscreen; autoplay; xr-spatial-tracking; gyroscope; accelerometer; pointer-lock"
                             allowfullscreen>
                         </iframe>
+                        <button class="configurator-poster" type="button">
+                            <img src="/assets/images/configurator/trolley-3d-konfigurator.webp" alt="White cabin trolley with orange DADA logo in the 3D luggage configurator" width="1200" height="1200" loading="eager" fetchpriority="high" decoding="async">
+                            <span class="configurator-poster__cta"><span class="configurator-poster__icon" aria-hidden="true"></span><span data-i18n="cfg_start">Start 3D</span></span>
+                        </button>
                     </div>
                 </div>
+                <div class="configurator-item__text">
+                    <h2 data-i18n="cfg_t1_h">Luggage Configurator: Design Your Own Cabin Trolley</h2>
+                    <p data-i18n="cfg_t1_p">This 3D luggage configurator shows a polycarbonate cabin trolley measuring 55 × 40 × 23 cm. Customers colour each component separately, enter their own colour code and set the shell from matte to glossy. They can upload a logo as PNG, JPG or SVG, place it directly on the case, and open the trolley to see the interior. Ideal for luggage brands, promotional products and corporate gifts.</p>
+                </div>
+                </article>
 
                 <!-- CONFIGURATOR CARD 2 (Row 1, Right) -->
+                <article class="configurator-item">
                 <div class="configurator-window">
                     <div class="configurator-window__bar">
                         <div class="configurator-window__left">
@@ -411,10 +422,20 @@
                             allowfullscreen
                             loading="lazy">
                         </iframe>
+                        <button class="configurator-poster" type="button">
+                            <img src="/assets/images/configurator/schuh-3d-konfigurator.webp" alt="White and silver sneakers in the 3D shoe configurator" width="1200" height="1200" loading="lazy" decoding="async">
+                            <span class="configurator-poster__cta"><span class="configurator-poster__icon" aria-hidden="true"></span><span data-i18n="cfg_start">Start 3D</span></span>
+                        </button>
                     </div>
                 </div>
+                <div class="configurator-item__text">
+                    <h2 data-i18n="cfg_t2_h">Shoe Configurator: Customise Sneakers in 3D</h2>
+                    <p data-i18n="cfg_t2_p">In the 3D shoe configurator, customers click a zone of the sneaker and choose its colour from a palette or mix their own shade. The surface can be changed from matte to glossy and from leather to metallic. The pair can be viewed from the side, from above and from behind, and the finished design saved as an image. Made for footwear brands, sportswear labels and online shops offering made-to-order shoes.</p>
+                </div>
+                </article>
 
                 <!-- CONFIGURATOR CARD 3 (Row 2, Left — directly below the 1st) -->
+                <article class="configurator-item">
                 <div class="configurator-window">
                     <div class="configurator-window__bar">
                         <div class="configurator-window__left">
@@ -442,8 +463,17 @@
                             allowfullscreen
                             loading="lazy">
                         </iframe>
+                        <button class="configurator-poster" type="button">
+                            <img src="/assets/images/configurator/badmoebel-3d-konfigurator.webp" alt="Bathroom vanity unit with two wooden drawers in the 3D furniture configurator" width="1200" height="1200" loading="lazy" decoding="async">
+                            <span class="configurator-poster__cta"><span class="configurator-poster__icon" aria-hidden="true"></span><span data-i18n="cfg_start">Start 3D</span></span>
+                        </button>
                     </div>
                 </div>
+                <div class="configurator-item__text">
+                    <h2 data-i18n="cfg_t3_h">Furniture Configurator: Bathroom Vanity in 3D</h2>
+                    <p data-i18n="cfg_t3_p">The 3D furniture configurator shows a 90 cm wide vanity unit with a washbasin and two drawers. Customers compare finishes such as wood and dark surfaces, open the drawers and turn the unit to see it from every side. A second product, a smart helmet with a glass visor, can be selected in the same window, showing how several products fit into one configurator. Suited to furniture makers, bathroom retailers and manufacturers with many variants.</p>
+                </div>
+                </article>
 
             </div><!-- /.configurator-gallery -->
 
@@ -463,7 +493,7 @@
                         <li data-i18n="cfg_7" data-i18n-html="true"><strong>One 3D model for everything</strong> — online shop, ads, social media and AR</li>
                     </ul>
                     <h3 data-i18n="cfg_8" data-i18n-html="true">Industries We Build Configurators For</h3>
-                    <p data-i18n="cfg_9" data-i18n-html="true">Furniture and interiors, fashion and footwear, luggage and bags, sporting goods and helmets, machinery and industrial products, packaging and custom merchandise. The live demos above show a trolley, a sneaker and a product studio.</p>
+                    <p data-i18n="cfg_9" data-i18n-html="true">Furniture and interiors, fashion and footwear, luggage and bags, sporting goods and helmets, machinery and industrial products, packaging and custom merchandise. The live demos above show a cabin trolley, a sneaker, a bathroom vanity and a helmet.</p>
                     <h3 data-i18n="cfg_10" data-i18n-html="true">How We Build Your 3D Configurator</h3>
                     <ul>
                         <li data-i18n="cfg_11" data-i18n-html="true"><strong>3D modelling</strong> — from your CAD files, photos or samples, optimised for the web</li>
@@ -579,6 +609,32 @@
                         document.exitFullscreen();
                     }
                 });
+            });
+
+            // Product picture covers the demo while its 3D model loads underneath.
+            // The demo is on another domain, so its progress is unknown: the visitor opens it.
+            document.querySelectorAll('.configurator-window').forEach(win => {
+                const poster = win.querySelector('.configurator-poster');
+                const frame = win.querySelector('iframe');
+                if (!poster || !frame) return;
+                let loaded = false, wanted = false;
+                frame.tabIndex = -1;
+                const reveal = () => {
+                    if (poster.classList.contains('is-hidden')) return;
+                    poster.classList.add('is-hidden');
+                    frame.removeAttribute('tabindex');
+                    frame.focus({ preventScroll: true });
+                };
+                const open = () => {
+                    if (wanted) return;
+                    wanted = true;
+                    if (loaded) return reveal();
+                    poster.classList.add('is-loading');
+                    setTimeout(reveal, 8000); // never trap the visitor behind the picture
+                };
+                frame.addEventListener('load', () => { loaded = true; if (wanted) reveal(); });
+                poster.addEventListener('click', open);
+                win.querySelector('.configurator-window__fullscreen-btn')?.addEventListener('click', open);
             });
 
             // Automatically swap button text & icon between "Fullscreen" and "Close"

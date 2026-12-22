@@ -6258,9 +6258,9 @@
     "page": "configurator"
   },
   "cfg_9": {
-    "en": "Furniture and interiors, fashion and footwear, luggage and bags, sporting goods and helmets, machinery and industrial products, packaging and custom merchandise. The live demos above show a trolley, a sneaker and a product studio.",
-    "de": "Möbel und Interior, Mode und Schuhe, Koffer und Taschen, Sportartikel und Helme, Maschinen und Industrieprodukte, Verpackungen und individuelles Merchandise. Die Live-Demos oben zeigen einen Trolley, einen Sneaker und ein Produktstudio.",
-    "fr": "Mobilier et décoration, mode et chaussures, bagages et sacs, articles de sport et casques, machines et produits industriels, emballages et merchandising personnalisé. Les démos ci-dessus présentent une valise, une sneaker et un studio produit.",
+    "en": "Furniture and interiors, fashion and footwear, luggage and bags, sporting goods and helmets, machinery and industrial products, packaging and custom merchandise. The live demos above show a cabin trolley, a sneaker, a bathroom vanity and a helmet.",
+    "de": "Möbel und Interior, Mode und Schuhe, Koffer und Taschen, Sportartikel und Helme, Maschinen und Industrieprodukte, Verpackungen und individuelles Merchandise. Die Live-Demos oben zeigen einen Trolley, einen Sneaker, einen Waschtisch und einen Helm.",
+    "fr": "Mobilier et décoration, mode et chaussures, bagages et sacs, articles de sport et casques, machines et produits industriels, emballages et merchandising personnalisé. Les démos ci-dessus présentent une valise, une sneaker, un meuble vasque et un casque.",
     "src": "en",
     "page": "configurator"
   },
@@ -6522,5 +6522,54 @@
     "fr": "Oui. Chaque site inclut une base SEO : titres structurés, chargement rapide, données structurées, sitemap et configuration de Google Analytics 4 et Search Console.",
     "src": "en",
     "page": "services/web-development-berlin"
+  },
+  "cfg_start": {
+    "en": "Start 3D",
+    "de": "3D starten",
+    "fr": "Lancer la 3D",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_t1_h": {
+    "en": "Luggage Configurator: Design Your Own Cabin Trolley",
+    "de": "Koffer-Konfigurator: Trolley selbst gestalten",
+    "fr": "Configurateur de bagages : créez votre valise cabine",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_t1_p": {
+    "en": "This 3D luggage configurator shows a polycarbonate cabin trolley measuring 55 × 40 × 23 cm. Customers colour each component separately, enter their own colour code and set the shell from matte to glossy. They can upload a logo as PNG, JPG or SVG, place it directly on the case, and open the trolley to see the interior. Ideal for luggage brands, promotional products and corporate gifts.",
+    "de": "Dieser 3D-Koffer-Konfigurator zeigt einen Kabinentrolley aus Polycarbonat mit den Maßen 55 × 40 × 23 cm. Kunden färben jedes Bauteil einzeln ein, geben einen eigenen Farbcode ein und stellen die Schale von matt bis glänzend ein. Ein Logo lässt sich als PNG, JPG oder SVG hochladen und direkt auf dem Koffer platzieren, und der Trolley lässt sich öffnen, um den Innenraum zu sehen. Ideal für Koffermarken, Werbeartikel und Firmengeschenke.",
+    "fr": "Ce configurateur de bagages 3D présente une valise cabine en polycarbonate de 55 × 40 × 23 cm. Vos clients colorent chaque élément séparément, saisissent leur propre code couleur et règlent la coque du mat au brillant. Ils importent un logo en PNG, JPG ou SVG, le placent directement sur la valise et ouvrent celle-ci pour découvrir l’intérieur. Idéal pour les marques de bagages, les objets publicitaires et les cadeaux d’entreprise.",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_t2_h": {
+    "en": "Shoe Configurator: Customise Sneakers in 3D",
+    "de": "Schuh-Konfigurator: Sneaker in 3D individualisieren",
+    "fr": "Configurateur de chaussures : personnalisez vos sneakers en 3D",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_t2_p": {
+    "en": "In the 3D shoe configurator, customers click a zone of the sneaker and choose its colour from a palette or mix their own shade. The surface can be changed from matte to glossy and from leather to metallic. The pair can be viewed from the side, from above and from behind, and the finished design saved as an image. Made for footwear brands, sportswear labels and online shops offering made-to-order shoes.",
+    "de": "Im 3D-Schuh-Konfigurator klicken Kunden eine Zone des Sneakers an und wählen die Farbe aus einer Palette oder mischen einen eigenen Farbton. Die Oberfläche lässt sich von matt bis glänzend und von Leder bis Metallic verändern. Das Paar ist von der Seite, von oben und von hinten zu sehen, und das fertige Design wird als Bild gespeichert. Gemacht für Schuhmarken, Sportlabels und Onlineshops mit individuell gefertigten Schuhen.",
+    "fr": "Dans le configurateur de chaussures 3D, vos clients cliquent sur une zone de la sneaker et choisissent sa couleur dans une palette ou créent leur propre teinte. La surface passe du mat au brillant et du cuir au métallisé. La paire se regarde de profil, de dessus et de l’arrière, et le design final s’enregistre en image. Conçu pour les marques de chaussures, les labels de sport et les boutiques en ligne proposant des modèles sur mesure.",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_t3_h": {
+    "en": "Furniture Configurator: Bathroom Vanity in 3D",
+    "de": "Möbel-Konfigurator: Waschtisch in 3D planen",
+    "fr": "Configurateur de meubles : meuble vasque en 3D",
+    "src": "en",
+    "page": "configurator"
+  },
+  "cfg_t3_p": {
+    "en": "The 3D furniture configurator shows a 90 cm wide vanity unit with a washbasin and two drawers. Customers compare finishes such as wood and dark surfaces, open the drawers and turn the unit to see it from every side. A second product, a smart helmet with a glass visor, can be selected in the same window, showing how several products fit into one configurator. Suited to furniture makers, bathroom retailers and manufacturers with many variants.",
+    "de": "Der 3D-Möbel-Konfigurator zeigt einen 90 cm breiten Waschtisch-Unterschrank mit Becken und zwei Schubladen. Kunden vergleichen Ausführungen wie Holz und dunkle Oberflächen, öffnen die Schubladen und drehen das Möbel, um es von allen Seiten zu sehen. Im selben Fenster lässt sich ein zweites Produkt wählen, ein Smart-Helm mit Glasvisier. So passen mehrere Produkte in einen Konfigurator. Geeignet für Möbelhersteller, Badausstatter und Hersteller mit vielen Varianten.",
+    "fr": "Le configurateur de meubles 3D présente un meuble vasque de 90 cm de large avec deux tiroirs. Vos clients comparent des finitions comme le bois et les surfaces sombres, ouvrent les tiroirs et font tourner le meuble pour le voir sous tous les angles. Un second produit, un casque connecté à visière en verre, se sélectionne dans la même fenêtre : plusieurs produits tiennent ainsi dans un seul configurateur. Adapté aux fabricants de meubles, aux spécialistes de la salle de bains et aux industriels aux nombreuses variantes.",
+    "src": "en",
+    "page": "configurator"
   }
 }
